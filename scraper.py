@@ -11,8 +11,8 @@ Metadata available from individual decision pages (without PDF):
   - case_name         : Full "Claimant v Respondent: ref" string
   - claimant          : Claimant name extracted from case name
   - respondent        : Respondent name extracted from case name
-  - decision_date     : Date of decision (ISO 8601)
-  - publication_date  : Date published on GOV.UK (ISO 8601)
+  - decision_date     : Date of decision, from the GOV.UK search API (ISO 8601)
+  - publication_date  : Date published or last updated on GOV.UK (ISO 8601)
   - jurisdiction_codes: List of jurisdiction tags shown on the page
   - country           : "England and Wales" or "Scotland"
   - tribunal_level    : "Employment Tribunal" or "Employment Appeal Tribunal"
@@ -38,6 +38,7 @@ Usage:
   pip install requests beautifulsoup4 lxml pdfplumber anthropic
   python scraper.py                  # normal scrape (no PDF parsing)
   python scraper.py --parse-pdfs     # scrape + parse PDFs for new cases
+  python scraper.py --dry-run        # check the case list only; no cost, no overwrite
   python scraper.py --retroactive    # parse PDFs for all cases with null outcome
 
 Requires ANTHROPIC_API_KEY environment variable for PDF parsing.
@@ -53,7 +54,7 @@ import re
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlencode, urljoin
+from urllib.parse import urljoin
 
 import requests
 from bs4 import BeautifulSoup
@@ -61,28 +62,33 @@ from bs4 import BeautifulSoup
 # ── Configuration ─────────────────────────────────────────────────────────────
 
 BASE_URL        = "https://www.gov.uk"
-SEARCH_PATH     = "/employment-tribunal-decisions"
+SEARCH_API      = "https://www.gov.uk/api/search.json"
+SEARCH_PAGE_SIZE = 500
+FIRST_YEAR      = 2024         # earliest decision year covered by the tracker
+MAX_REMOVED_SHARE = 0.2        # stop if a run would remove more of the data than this
+MAX_NEW         = 500          # new cases per run; the rest are picked up next time
+MAX_PDF_ATTEMPTS = 3           # runs in which to retry a PDF that could not be read
 OUTPUT_FILE     = Path("data/et-decisions.json")
 REQUEST_DELAY   = 1.2          # seconds between requests (polite crawling)
-MAX_PAGES       = 50           # safety cap per jurisdiction search (~500 cases)
 SESSION_TIMEOUT = 15           # seconds
 PDF_TIMEOUT     = 30           # seconds for PDF downloads
 PDF_MAX_CHARS   = 12000        # characters to send to Claude (cost control)
 
-# Jurisdiction codes relevant to Equality Act 2010 discrimination claims.
-EA2010_JURISDICTION_IDS = [
-    "AdaDis",   # Age Discrimination
-    "DaDis",    # Disability Discrimination
-    "SexD",     # Sex Discrimination
-    "RacD",     # Race Discrimination
-    "ReBDis",   # Religion or Belief Discrimination
-    "SODis",    # Sexual Orientation Discrimination/Transexualism
-    "MP",       # Maternity and Pregnancy Rights
-    "VicDis",   # Victimisation Discrimination
-    "Har",      # Harassment
-]
-
-KEYWORD_QUERIES = ["equality act 2010"]
+# GOV.UK tags for Equality Act 2010 claims, with the names used in the data file.
+# The service silently ignores filters it does not recognise, so these must
+# match its own slugs exactly.
+EA2010_CATEGORIES = {
+    "age-discrimination":                "Age Discrimination",
+    "disability-discrimination":         "Disability Discrimination",
+    "harassment":                        "Harassment",
+    "maternity-and-pregnancy-rights":    "Maternity and Pregnancy Rights",
+    "race-discrimination":               "Race Discrimination",
+    "religion-or-belief-discrimination": "Religion or Belief Discrimination",
+    "sex-discrimination":                "Sex Discrimination",
+    "sexual-orientation-discrimination-transexualism":
+        "Sexual Orientation Discrimination/Transexualism",
+    "victimisation-discrimination":      "Victimisation Discrimination",
+}
 
 # Claude model for PDF analysis
 CLAUDE_MODEL = "claude-haiku-4-5-20251001"
@@ -231,10 +237,11 @@ DECISION TEXT:
 """
 
 
-def parse_pdf_with_claude(pdf_text: str, api_key: str) -> dict:
+def parse_pdf_with_claude(pdf_text: str, api_key: str) -> dict | None:
     """
     Send extracted PDF text to Claude Haiku for structured extraction.
-    Returns a dict with the extracted fields, or NULL_PARSE_RESULT on failure.
+    Returns a dict with the extracted fields, or None if the call
+    failed, so that the case is retried on a later run.
     """
     try:
         import anthropic
@@ -316,10 +323,10 @@ def parse_pdf_with_claude(pdf_text: str, api_key: str) -> dict:
 
     except json.JSONDecodeError as exc:
         log.warning("Claude response was not valid JSON: %s", exc)
-        return dict(NULL_PARSE_RESULT)
+        return None
     except Exception as exc:
         log.warning("Claude API call failed: %s", exc)
-        return dict(NULL_PARSE_RESULT)
+        return None
 
 
 def parse_case_pdf(session: requests.Session, case: dict, api_key: str) -> dict:
@@ -344,6 +351,8 @@ def parse_case_pdf(session: requests.Session, case: dict, api_key: str) -> dict:
     time.sleep(0.5)  # brief pause before API call
 
     parsed = parse_pdf_with_claude(pdf_text, api_key)
+    if parsed is None:
+        return base
     base.update(parsed)
     base["pdf_parsed"] = True
     base["pdf_parsed_at"] = datetime.now(timezone.utc).isoformat()
@@ -357,74 +366,6 @@ def parse_case_pdf(session: requests.Session, case: dict, api_key: str) -> dict:
         parsed.get("judge"),
     )
     return base
-
-
-# ── Search result scraper ─────────────────────────────────────────────────────
-
-def get_search_page(session: requests.Session, params: dict, page: int) -> list[dict]:
-    """Fetch one page of search results. Returns list of {slug, case_name, date_raw}."""
-    p = dict(params)
-    p["page"] = page
-    url = BASE_URL + SEARCH_PATH + "?" + urlencode(p)
-
-    try:
-        r = session.get(url, timeout=SESSION_TIMEOUT)
-        r.raise_for_status()
-    except requests.RequestException as exc:
-        log.warning("Search page failed (%s): %s", url, exc)
-        return []
-
-    soup = BeautifulSoup(r.text, "lxml")
-    results = []
-
-    for item in soup.select(".gem-c-document-list__item, li.gem-c-document-list__item"):
-        link_el = item.select_one("a")
-        if not link_el:
-            continue
-        href  = link_el.get("href", "")
-        title = link_el.get_text(strip=True)
-
-        date_raw = ""
-        for meta in item.select(".gem-c-document-list__item-metadata, .gem-c-document-list__attribute"):
-            text = meta.get_text(strip=True)
-            if re.search(r"\d{4}", text):
-                date_raw = re.sub(r"^(Decided|Published|Date):\s*", "", text, flags=re.I)
-                break
-
-        slug = href.rstrip("/").split("/")[-1] if href else ""
-        if slug and SEARCH_PATH in href:
-            results.append({
-                "slug":      slug,
-                "case_name": title,
-                "date_raw":  date_raw,
-                "page_url":  urljoin(BASE_URL, href),
-            })
-
-    return results
-
-
-def get_total_pages(session: requests.Session, params: dict) -> int:
-    """Fetch page 1 to determine total page count."""
-    p = dict(params)
-    p["page"] = 1
-    url = BASE_URL + SEARCH_PATH + "?" + urlencode(p)
-    try:
-        r = session.get(url, timeout=SESSION_TIMEOUT)
-        r.raise_for_status()
-    except requests.RequestException:
-        return 0
-
-    soup = BeautifulSoup(r.text, "lxml")
-
-    nav = soup.select_one(".gem-c-pagination, .pagination, nav[aria-label*='pagination']")
-    if nav:
-        text = nav.get_text(" ", strip=True)
-        m = re.search(r"page\s+\d+\s+of\s+(\d+)", text, re.I)
-        if m:
-            return min(int(m.group(1)), MAX_PAGES)
-
-    items = soup.select(".gem-c-document-list__item")
-    return 1 if items else 0
 
 
 # ── Individual decision page scraper ─────────────────────────────────────────
@@ -530,7 +471,7 @@ def load_existing(path: Path) -> dict[str, dict]:
             if isinstance(data, dict) and "cases" in data:
                 return {c["page_url"]: c for c in data["cases"] if c.get("page_url")}
         except (json.JSONDecodeError, KeyError):
-            log.warning("Could not load existing data — starting fresh.")
+            raise RuntimeError(f"{path} could not be read. Stopped so it is not overwritten.")
     return {}
 
 
@@ -568,37 +509,75 @@ def save_results(path: Path, cases: dict[str, dict], pdf_parsing_enabled: bool =
 
 # ── Search and collect ────────────────────────────────────────────────────────
 
-def collect_slugs(session: requests.Session) -> dict[str, dict]:
-    """Run all searches and return a dict of {page_url: partial_record}."""
-    slugs: dict[str, dict] = {}
+def query_search_api(session: requests.Session, params: list[tuple]) -> dict:
+    """Call the GOV.UK search API, retrying. Raises if it keeps failing."""
+    error = None
+    for attempt in range(4):
+        try:
+            r = session.get(SEARCH_API, params=params, timeout=60)
+            r.raise_for_status()
+            return r.json()
+        except (requests.RequestException, ValueError) as exc:
+            error = exc
+            log.warning("Search API attempt %d failed: %s", attempt + 1, exc)
+            time.sleep(5 * (attempt + 1))
+    raise RuntimeError(f"GOV.UK search API unavailable: {error}")
 
-    for jid in EA2010_JURISDICTION_IDS:
-        params = {"jurisdiction_id": jid}
-        log.info("Searching jurisdiction_id=%s …", jid)
-        total = get_total_pages(session, params)
-        log.info("  %d pages found for %s", total, jid)
-        for page in range(1, total + 1):
+
+def collect_cases(session: requests.Session) -> dict[str, dict]:
+    """
+    Return every decision GOV.UK tags with an Equality Act category and dates
+    from FIRST_YEAR onwards, as {page_url: fields}. Raises rather than
+    returning a partial list, because cases missing from it are removed.
+    """
+    found: dict[str, dict] = {}
+    for year in range(FIRST_YEAR, datetime.now(timezone.utc).year + 1):
+        in_year: dict[str, dict] = {}
+        total, start = None, 0
+        while total is None or start < total:
+            params = [
+                ("filter_document_type", "employment_tribunal_decision"),
+                ("filter_tribunal_decision_decision_date", f"from:{year}-01-01,to:{year}-12-31"),
+                ("fields", "title,link,public_timestamp,"
+                           "tribunal_decision_decision_date,tribunal_decision_categories"),
+                ("order", "public_timestamp"),
+                ("count", SEARCH_PAGE_SIZE),
+                ("start", start),
+            ] + [("filter_tribunal_decision_categories[]", s) for s in EA2010_CATEGORIES]
+            data = query_search_api(session, params)
+            total = data["total"]
+            for r in data["results"]:
+                date = (r.get("tribunal_decision_decision_date") or "")[:10]
+                tags = [t for t in r.get("tribunal_decision_categories") or []
+                        if t in EA2010_CATEGORIES]
+                # Checked here too, in case GOV.UK ever ignores the filter again
+                if not tags or not date.startswith(str(year)):
+                    raise RuntimeError(f"GOV.UK returned a case outside the filter: {r.get('link')}")
+                in_year[urljoin(BASE_URL, r["link"])] = {
+                    "decision_date":      date,
+                    "publication_date":   (r.get("public_timestamp") or "")[:10],
+                    "jurisdiction_codes": [EA2010_CATEGORIES[t] for t in tags],
+                }
+            start += SEARCH_PAGE_SIZE
             time.sleep(REQUEST_DELAY)
-            results = get_search_page(session, params, page)
-            for r in results:
-                if r["page_url"] not in slugs:
-                    slugs[r["page_url"]] = r
-            log.info("  page %d/%d — %d unique cases so far", page, total, len(slugs))
+        if len(in_year) != total:
+            raise RuntimeError(f"{year}: GOV.UK reports {total} cases but listed {len(in_year)}")
+        log.info("  %d: %d cases", year, total)
+        found.update(in_year)
+    return found
 
-    for q in KEYWORD_QUERIES:
-        params = {"query": q}
-        log.info("Searching query='%s' …", q)
-        total = get_total_pages(session, params)
-        log.info("  %d pages found for '%s'", total, q)
-        for page in range(1, total + 1):
-            time.sleep(REQUEST_DELAY)
-            results = get_search_page(session, params, page)
-            for r in results:
-                if r["page_url"] not in slugs:
-                    slugs[r["page_url"]] = r
-            log.info("  page %d/%d — %d unique cases so far", page, total, len(slugs))
 
-    return slugs
+def reconcile(existing: dict[str, dict], listed: dict[str, dict]) -> dict[str, dict]:
+    """
+    Keep only cases on the GOV.UK list, with GOV.UK's decision dates and tags.
+    Stops if that would remove an implausible share of the data.
+    """
+    kept = {url: {**case, **listed[url]} for url, case in existing.items() if url in listed}
+    removed = len(existing) - len(kept)
+    if existing and removed > MAX_REMOVED_SHARE * len(existing):
+        raise RuntimeError(f"Would remove {removed} of {len(existing)} cases. Nothing changed.")
+    log.info("Kept %d cases, removed %d not on the GOV.UK list", len(kept), removed)
+    return kept
 
 
 # ── Retroactive PDF parsing mode ─────────────────────────────────────────────
@@ -697,7 +676,18 @@ def main() -> None:
         action="store_true",
         help="Parse PDFs for all existing cases with null outcome (requires ANTHROPIC_API_KEY)",
     )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="List and reconcile only. Writes to a separate file and calls no paid service",
+    )
+    parser.add_argument("--output", type=Path, help="Output file for --dry-run")
+    parser.add_argument("--input", type=Path, default=OUTPUT_FILE, help="Existing data file")
+    parser.add_argument("--max-new", type=int, default=MAX_NEW,
+                        help=f"Most cases to fetch in one run (default {MAX_NEW})")
     args = parser.parse_args()
+    if args.input != OUTPUT_FILE and not args.dry_run:
+        parser.error("--input can only be used with --dry-run")
 
     api_key = os.environ.get("ANTHROPIC_API_KEY", "")
 
@@ -707,30 +697,44 @@ def main() -> None:
 
     log.info("=== Balance Works ET Decisions Scraper ===")
     session  = make_session()
-    existing = load_existing(OUTPUT_FILE)
+    existing = load_existing(args.input)
     log.info("Loaded %d existing cases from %s", len(existing), OUTPUT_FILE)
 
-    candidates = collect_slugs(session)
-    new_urls   = [url for url in candidates if url not in existing]
-    log.info(
-        "Found %d candidates (%d already scraped, %d new)",
-        len(candidates), len(existing), len(new_urls),
-    )
+    log.info("Listing Equality Act decisions on GOV.UK …")
+    listed  = collect_cases(session)
+    merged  = reconcile(existing, listed)
+    new_urls = sorted((u for u in listed if u not in merged),
+                      key=lambda u: listed[u]["publication_date"], reverse=True)
+    log.info("GOV.UK lists %d cases; %d are new", len(listed), len(new_urls))
 
-    merged = dict(existing)
-    for i, url in enumerate(new_urls, 1):
-        log.info("[%d/%d] Scraping: %s", i, len(new_urls), url)
-        detail = scrape_decision_page(session, url)
-        if detail:
-            # Optionally parse PDF for new cases if --parse-pdfs was passed
-            if args.parse_pdfs and api_key and detail.get("pdf_url"):
-                log.info("  Parsing PDF for new case %s …", detail.get("case_ref", "?"))
-                parse_result = parse_case_pdf(session, detail, api_key)
-                detail.update(parse_result)
-            merged[url] = detail
+    if args.dry_run:
+        log.info("Dry run: no pages fetched, no PDFs read.")
+        save_results(args.output or OUTPUT_FILE.with_name("et-decisions-dry-run.json"),
+                     merged, pdf_parsing_enabled=True)
+        return
+
+    retry = []
+    if args.parse_pdfs and api_key:
+        retry = [u for u, c in merged.items() if c.get("pdf_url") and not c.get("pdf_parsed")
+                 and c.get("pdf_attempts", 0) < MAX_PDF_ATTEMPTS]
+    todo = (new_urls + retry)[: args.max_new]
+    if len(new_urls) + len(retry) > len(todo):
+        log.info("Doing %d this run; %d left for the next", len(todo),
+                 len(new_urls) + len(retry) - len(todo))
+
+    for i, url in enumerate(todo, 1):
+        log.info("[%d/%d] %s", i, len(todo), url)
+        case = merged.get(url) or scrape_decision_page(session, url)
+        if not case:
+            continue
+        case = {**case, **listed[url]}
+        if args.parse_pdfs and api_key and case.get("pdf_url"):
+            attempts = case.get("pdf_attempts", 0) + 1
+            case.update(parse_case_pdf(session, case, api_key))
+            case["pdf_attempts"] = attempts
+        merged[url] = case
         if i % 50 == 0:
             save_results(OUTPUT_FILE, merged, pdf_parsing_enabled=args.parse_pdfs)
-            log.info("Intermediate save at %d cases.", len(merged))
 
     save_results(OUTPUT_FILE, merged, pdf_parsing_enabled=args.parse_pdfs)
     log.info("Done. Total cases: %d", len(merged))

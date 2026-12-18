@@ -12,7 +12,7 @@ Monthly GitHub Actions scraper for the [GOV.UK Employment Tribunal Decisions ser
 
 ## What is scraped
 
-Searches the GOV.UK ET decisions service using nine Equality Act 2010 jurisdiction codes plus a keyword query. For each new case found, the individual decision page is fetched to extract metadata, then the decision PDF is downloaded and parsed with Claude.
+Searches the GOV.UK ET decisions service through the GOV.UK search API for every decision from 2024 onwards with any of nine Equality Act 2010 tags. Each run compares the full list with the data file: cases no longer on the list are removed, and dates and tags are refreshed from GOV.UK. The run stops without saving if the list is incomplete or would remove more than 20% of the data. At most 500 new cases are fetched per run; the rest follow next time. Use `python scraper.py --dry-run` to check the list free of charge. For each new case found, the individual decision page is fetched to extract metadata, then the decision PDF is downloaded and parsed with Claude.
 
 ## Available metadata (from HTML — no PDF required)
 
