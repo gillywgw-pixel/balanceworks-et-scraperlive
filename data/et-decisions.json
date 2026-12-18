@@ -3,9 +3,9 @@
     "description": "Employment Tribunal decisions tagged with Equality Act 2010 jurisdiction codes, with PDF-parsed outcome and award data where available.",
     "source": "GOV.UK Employment Tribunal Decisions service",
     "source_url": "https://www.gov.uk/employment-tribunal-decisions",
-    "last_updated": "2026-12-18T22:53:54.401790+00:00",
-    "total_cases": 9585,
-    "pdf_parsed_cases": 9584,
+    "last_updated": "2026-12-18T23:07:32.760761+00:00",
+    "total_cases": 9673,
+    "pdf_parsed_cases": 9672,
     "pdf_parsing_model": "claude-haiku-4-5-20251001"
   },
   "cases": [
@@ -52335,6 +52335,43 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "",
+      "case_name": "Mrs R Hussain v Commissioners for HM Revenue and Customs: 1307880/2022 and Others",
+      "claimant": "Mrs R Hussain",
+      "respondent": "Commissioners for HM Revenue and Customs: 1307880/2022 and Others",
+      "decision_date": "2026-05-22",
+      "publication_date": "2026-06-17",
+      "jurisdiction_codes": [
+        "Age Discrimination",
+        "Disability Discrimination",
+        "Race Discrimination",
+        "Religion or Belief Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a311a2de50716856ed4b153/Rubina_Hussain_v_Commissioners_for_His_Majesty_s_Revenue_and_customs_-_1307880.2022.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mrs-r-hussain-v-commissioners-for-hm-revenue-and-customs-1307880-slash-2022-and-others",
+      "scraped_at": "2026-12-18T22:59:54.340067+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:00:00.709359+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [
+        "Direct Discrimination",
+        "Harassment"
+      ],
+      "judge": "Employment Judge Edmonds",
+      "tribunal_office": "Birmingham",
+      "key_principle": "Multiple claims struck out as abuse of process under Henderson v Henderson rule; deposit order imposed on weak allegations.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "6003310/2024",
       "case_name": "A Jimmie v HG Lettings Ltd: 6003310/2024",
       "claimant": "A Jimmie",
@@ -52726,6 +52763,42 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "2500990/2024",
+      "case_name": "Ms Ergul v Department for Work and Pensions: 2500990/2024",
+      "claimant": "Ms Ergul",
+      "respondent": "Department for Work and Pensions",
+      "decision_date": "2026-05-21",
+      "publication_date": "2026-06-19",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a3150a31ebd10206661e1ca/Ms_Ergul_v_Department_for_Work_and_Pensions_2500990-24_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/ms-ergul-v-department-for-work-and-pensions-2500990-slash-2024",
+      "scraped_at": "2026-12-18T22:59:25.457126+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T22:59:44.230802+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Harassment",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Employment Judge Aspden",
+      "tribunal_office": "Newcastle",
+      "key_principle": "Tribunal lacked jurisdiction to determine Equality Act complaints; unfair dismissal claims dismissed.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "6006571/2024",
       "case_name": "Ms D Fox v Ramsay Health Care (UK) Operations Ltd: 6006571/2024",
       "claimant": "Ms D Fox",
@@ -53037,6 +53110,72 @@
       "judge": "Employment Judge Tynan",
       "tribunal_office": "Cambridge",
       "key_principle": "Withdrawal on eve of hearing dismissed to prevent abuse of process and protect respondent from future similar claims.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6007406/2026",
+      "case_name": "Mr D O'Meara v Diligenta Ltd: 6023347/2025 and 6007406/2026",
+      "claimant": "Mr D O'Meara",
+      "respondent": "Diligenta Ltd: 6023347/2025 and",
+      "decision_date": "2026-05-20",
+      "publication_date": "2026-06-16",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a300eead95ffddb05d4b088/Mr_D_O_Meara_v_Diligenta_Limited_6023347-2025___6007406-2026_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-d-omeara-v-diligenta-ltd-6023347-slash-2025-and-6007406-slash-2026",
+      "scraped_at": "2026-12-18T23:01:07.522910+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:01:10.404626+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Hutchings",
+      "tribunal_office": "Cambridge Employment Tribunal",
+      "key_principle": "Tribunal lacks jurisdiction to hear health and safety complaints at preliminary hearing stage.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6003170/2025",
+      "case_name": "Mr N Curelea-Beer v EE Ltd: 6003170/2025",
+      "claimant": "Mr N Curelea-Beer",
+      "respondent": "EE Ltd",
+      "decision_date": "2026-05-20",
+      "publication_date": "2026-06-11",
+      "jurisdiction_codes": [
+        "Race Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2960acf553ec1112221919/Mr_N_Curelea-Beer_v_EE_Limited_-_60031700_2025_-_Hearing.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-n-curelea-beer-v-ee-ltd-6003170-slash-2025",
+      "scraped_at": "2026-12-18T23:01:56.277481+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:01:58.682916+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Race"
+      ],
+      "claim_types": [
+        "Harassment"
+      ],
+      "judge": "Employment Judge Stephen Shore",
+      "tribunal_office": "Sheffield Employment Tribunal",
+      "key_principle": "Harassment claims presented out of time fail without extension and on merits.",
       "pdf_attempts": 1
     },
     {
@@ -53468,6 +53607,77 @@
       "judge": "M Sutherland",
       "tribunal_office": "Edinburgh",
       "key_principle": "Default judgment revoked where respondent failed to respond due to mental health crisis and lack of notice receipt.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6010809/2024",
+      "case_name": "P Francis v London Borough of Southwark: 6010809/2024",
+      "claimant": "P Francis",
+      "respondent": "London Borough of Southwark",
+      "decision_date": "2026-05-19",
+      "publication_date": "2026-06-17",
+      "jurisdiction_codes": [
+        "Race Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a3137a6cd3a3f24b55a5c0d/Ms_P_Francis_v_London_Borough_of_Southwark_Judgment_2__6010809-2024.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/p-francis-v-london-borough-of-southwark-6010809-slash-2024",
+      "scraped_at": "2026-12-18T23:00:02.121054+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:00:04.517426+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Race"
+      ],
+      "claim_types": [
+        "Direct Discrimination"
+      ],
+      "judge": "Employment Judge Tueje",
+      "tribunal_office": "London South",
+      "key_principle": "Direct race discrimination complaint and unfair dismissal complaint dismissed as not well-founded.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6002700/2025",
+      "case_name": "L Evans v Fishco Fine Foods Ltd: 6002700/2025",
+      "claimant": "L Evans",
+      "respondent": "Fishco Fine Foods Ltd",
+      "decision_date": "2026-05-19",
+      "publication_date": "2026-06-16",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2ff31d1f6fa5c3377e5f4b/Lileth_Evans_v_Fishco_Fine_Food_Ltd_6002700_2025_.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/l-evans-v-fishco-fine-foods-ltd-6002700-slash-2025",
+      "scraped_at": "2026-12-18T23:00:58.079065+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:01:01.407382+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Sex"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Harassment"
+      ],
+      "judge": "Employment Judge Codd",
+      "tribunal_office": "Birmingham",
+      "key_principle": "Application to amend claim for sex discrimination and harassment succeeded; victimisation claim refused.",
       "pdf_attempts": 1
     },
     {
@@ -53920,6 +54130,74 @@
       "judge": "Employment Judge Batten",
       "tribunal_office": null,
       "key_principle": "Unfair dismissal claim struck out as claimant lacked two years' qualifying service.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6003405/2025",
+      "case_name": "K Sohal v Kent County Council: 6003405/2025",
+      "claimant": "K Sohal",
+      "respondent": "Kent County Council",
+      "decision_date": "2026-05-18",
+      "publication_date": "2026-06-17",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2bb22cd95ffddb05d4af15/Kuldip_Sohal_v_Kent_County_Council_6003405-2025.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/k-sohal-v-kent-county-council-6003405-slash-2025",
+      "scraped_at": "2026-12-18T23:00:14.222057+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:00:17.309523+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Tueje",
+      "tribunal_office": null,
+      "key_principle": "Claims dismissed under Rule 28 procedural rules.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "1303250/2025",
+      "case_name": "Miss C Twigg v Mr M Arulampalam (Sometimes Known as M Isshani) and Sharjana Ltd (Dismissed as Party): 1303250/2025",
+      "claimant": "Miss C Twigg",
+      "respondent": "Mr M Arulampalam (Sometimes Known as M Isshani) and Sharjana Ltd (Dismissed as Party)",
+      "decision_date": "2026-05-18",
+      "publication_date": "2026-06-09",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a27bed68e85b4e5346ac0ff/Miss_C_Twigg_v_Mr_Methalathan_Arulampalam_and_another_-_1303250_2025_-_Final.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/miss-c-twigg-v-mr-m-arulampalam-sometimes-known-as-m-isshani-and-sharjana-ltd-dismissed-as-party-1303250-slash-2025",
+      "scraped_at": "2026-12-18T23:03:09.445991+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:03:13.343335+00:00",
+      "outcome": "Claimant Won",
+      "total_award": 31259.16,
+      "award_breakdown": {
+        "injury_to_feelings": 18000.0,
+        "loss_of_earnings": 12478.72,
+        "other": 781.44
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Indirect Discrimination",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Employment Judge Codd",
+      "tribunal_office": "Birmingham",
+      "key_principle": "Disability discrimination and unfavourable treatment claims succeeded; reasonable adjustment claim dismissed.",
       "pdf_attempts": 1
     },
     {
@@ -54437,6 +54715,37 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "6004842/2025",
+      "case_name": "H Stromberg v Highgate Care: 6004842/2025",
+      "claimant": "H Stromberg",
+      "respondent": "Highgate Care",
+      "decision_date": "2026-05-15",
+      "publication_date": "2026-06-11",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a295be2f553ec1112221913/Helen_Stromberg_V_Highgate_Care_6004842-2025-Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/h-stromberg-v-highgate-care-6004842-slash-2025",
+      "scraped_at": "2026-12-18T23:01:47.033457+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:01:49.321770+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Lancaster",
+      "tribunal_office": null,
+      "key_principle": "Claim struck out for non-compliance with tribunal order and failure to actively pursue.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "6003629/2024",
       "case_name": "H Alderton v  Ferring Dental Clinic Ltd and others: 6003629/2024",
       "claimant": "H Alderton",
@@ -54668,6 +54977,109 @@
       "judge": "M A Macleod",
       "tribunal_office": "Edinburgh",
       "key_principle": "Amendment applications must balance injustice and hardship; claimant must pursue new claims separately to prevent procedural delay.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6012599/2025",
+      "case_name": "Mr J Lord v Pantaenius UK Ltd: 6009726/2024 and 6012599/2025",
+      "claimant": "Mr J Lord",
+      "respondent": "Pantaenius UK Ltd: 6009726/2024 and",
+      "decision_date": "2026-05-14",
+      "publication_date": "2026-06-19",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a32775d0bea238415c9a14e/Mr_J_Lord_-vs-_Pantaenius_UK_Ltd_-_6009726.2024___1_other_-_Reconsideration_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-j-lord-v-pantaenius-uk-ltd-6009726-slash-2024-and-6012599-slash-2025",
+      "scraped_at": "2026-12-18T22:59:05.751843+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T22:59:09.803135+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Livesey",
+      "tribunal_office": null,
+      "key_principle": "Reconsideration applications require reasonable prospect of varying judgment; finality in litigation is a key consideration.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6002364/2025",
+      "case_name": "Mrs N Olaniyi v Newcastle Upon Tyne Hospitals NHS Foundation Trust: 6002364/2025",
+      "claimant": "Mrs N Olaniyi",
+      "respondent": "Newcastle Upon Tyne Hospitals NHS Foundation Trust",
+      "decision_date": "2026-05-14",
+      "publication_date": "2026-06-16",
+      "jurisdiction_codes": [
+        "Disability Discrimination",
+        "Race Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2c0641c39255c595b507df/Mrs_N_Olaniyi_v_Newcastle_upon_Tyne_Hospitals_NHS_Foundation_Trust_6002364-25_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mrs-n-olaniyi-v-newcastle-upon-tyne-hospitals-nhs-foundation-trust-6002364-slash-2025",
+      "scraped_at": "2026-12-18T23:01:16.500888+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:01:19.638703+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Race",
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Harassment"
+      ],
+      "judge": "Employment Judge Maidment",
+      "tribunal_office": "Newcastle",
+      "key_principle": "Direct discrimination and harassment claims based on race and disability were not established on evidence.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "1303274/2025",
+      "case_name": "R A Taylor v CDS (Superstores International) Ltd: 1303274/2025",
+      "claimant": "R A Taylor",
+      "respondent": "CDS (Superstores International) Ltd",
+      "decision_date": "2026-05-14",
+      "publication_date": "2026-06-09",
+      "jurisdiction_codes": [
+        "Disability Discrimination",
+        "Sex Discrimination",
+        "Sexual Orientation Discrimination/Transexualism",
+        "Victimisation Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a27bceb56960b0542c0b1ef/Robert_Austin_Taylor_v_CDS__Superstores_International__Limited_1303274_2025_SO_Judgement.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/r-a-taylor-v-cds-superstores-international-ltd-1303274-slash-2025",
+      "scraped_at": "2026-12-18T23:03:04.753361+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:03:08.042297+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Broughton",
+      "tribunal_office": null,
+      "key_principle": "Claim struck out for non-compliance with tribunal orders and failure to actively pursue proceedings.",
       "pdf_attempts": 1
     },
     {
@@ -54934,6 +55346,41 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "1811237/2024",
+      "case_name": "Miss C O'Connor v Safe Haven Adolescent Care Group Ltd: 1811237/2024",
+      "claimant": "Miss C O'Connor",
+      "respondent": "Safe Haven Adolescent Care Group Ltd",
+      "decision_date": "2026-05-13",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a15846429bb11891b1cf0f4/Miss_C_O_Connor_v_Safe_Heaven_Adolescent_Care_Group_Limited_-_1811237-_2024.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/miss-c-oconnor-v-safe-haven-adolescent-care-group-ltd-1811237-slash-2024",
+      "scraped_at": "2026-12-18T23:06:56.920244+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:07:01.013302+00:00",
+      "outcome": "Claimant Won",
+      "total_award": 46621.45,
+      "award_breakdown": {
+        "injury_to_feelings": 11000.0,
+        "loss_of_earnings": 32230.0,
+        "other": 1929.0
+      },
+      "protected_characteristics": [],
+      "claim_types": [
+        "Failure to Make Reasonable Adjustments",
+        "Victimisation",
+        "Harassment"
+      ],
+      "judge": "JM Wade",
+      "tribunal_office": "Leeds",
+      "key_principle": "Unfair dismissal and failure to make reasonable adjustments upheld; harassment and victimisation claims dismissed.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "1306150/2023",
       "case_name": "Mr M Tranter v Woodhull Roofing Ltd and Mr S Pike: 1306150/2023",
       "claimant": "Mr M Tranter",
@@ -55112,6 +55559,79 @@
       "judge": "C McManus",
       "tribunal_office": "Glasgow",
       "key_principle": "Claimant failed to establish disability status during material period despite prior medical events.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6022697/2024",
+      "case_name": "Miss W Zulu v Habitat Support Services Ltd and Others: 6022697/2024",
+      "claimant": "Miss W Zulu",
+      "respondent": "Habitat Support Services Ltd and Others",
+      "decision_date": "2026-05-12",
+      "publication_date": "2026-06-19",
+      "jurisdiction_codes": [
+        "Maternity and Pregnancy Rights"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a32764400ff27f06e3ef945/Miss_Winnie_Zulu_-vs-_1._Habitat_Support_Services_Ltd__2._Mr_Isaac_Harriot_Miller___3._Miss_Michelle_Harriot_-_6022697.2024_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/miss-w-zulu-v-habitat-support-services-ltd-and-others-6022697-slash-2024",
+      "scraped_at": "2026-12-18T22:59:00.387212+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T22:59:04.340725+00:00",
+      "outcome": "Claimant Won",
+      "total_award": 37456.78,
+      "award_breakdown": {
+        "injury_to_feelings": 15000.0,
+        "loss_of_earnings": 15601.47,
+        "other": 6855.31
+      },
+      "protected_characteristics": [
+        "Pregnancy and Maternity"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Employment Judge Rayner",
+      "tribunal_office": "Southampton",
+      "key_principle": "Dismissal related to pregnancy constitutes automatic unfair dismissal and pregnancy discrimination.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "2301701/2024",
+      "case_name": "B Mingo v The Royal Marsden NHS Foundation Trust: 2301701/2024",
+      "claimant": "B Mingo",
+      "respondent": "The Royal Marsden NHS Foundation Trust",
+      "decision_date": "2026-05-12",
+      "publication_date": "2026-06-16",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2ffa49d95ffddb05d4b065/Blanca_Mingo_v_The_Royal_Marsden_NHS_Foundation_Trust_2301701-2024_Judgment_12-05-2026.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/b-mingo-v-the-royal-marsden-nhs-foundation-trust-2301701-slash-2024",
+      "scraped_at": "2026-12-18T23:01:21.769725+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:01:32.458041+00:00",
+      "outcome": "Claimant Won",
+      "total_award": 7366.06,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": 2377.54,
+        "other": 4988.52
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Harassment",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "MJ Reed",
+      "tribunal_office": "London South",
+      "key_principle": "Unfair dismissal found; disability discrimination claims dismissed despite procedural issues.",
       "pdf_attempts": 1
     },
     {
@@ -55429,6 +55949,37 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "6005500/2025",
+      "case_name": "S Thurlow v Utopia Landscapes Ltd: 6005500/2025",
+      "claimant": "S Thurlow",
+      "respondent": "Utopia Landscapes Ltd",
+      "decision_date": "2026-05-11",
+      "publication_date": "2026-06-19",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6878fbd87ea2091686363917/S_Thurlow_-vs-_Utopia_Landscapes_Limited_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/s-thurlow-v-utopia-landscapes-ltd-6005500-slash-2025",
+      "scraped_at": "2026-12-18T22:59:15.520218+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T22:59:19.048782+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Bax",
+      "tribunal_office": null,
+      "key_principle": "Claimant lacking two years service cannot pursue unfair dismissal claim under Employment Rights Act 1996.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "2411493/2023",
       "case_name": "Miss J Kantarama v Manchester City Council: 2411493/2023",
       "claimant": "Miss J Kantarama",
@@ -55597,6 +56148,75 @@
       "judge": "Employment Judge Mensah",
       "tribunal_office": "West Midlands Employment Tribunal",
       "key_principle": "Claims for failure to make reasonable adjustments on disability grounds were dismissed.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "1804451/2025",
+      "case_name": "Miss G Wilkinson v The Hall Thornton Dale Ltd: 1804451/2025",
+      "claimant": "Miss G Wilkinson",
+      "respondent": "The Hall Thornton Dale Ltd",
+      "decision_date": "2026-05-08",
+      "publication_date": "2026-06-19",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a21256558aae59498cb2a14/Miss_G_Wilkinson_v_The_Hall_Thornton_Dale_Ltd_-Final_1804155.2025.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/miss-g-wilkinson-v-the-hall-thornton-dale-ltd-1804451-slash-2025",
+      "scraped_at": "2026-12-18T22:59:20.462671+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T22:59:24.043042+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Failure to Make Reasonable Adjustments",
+        "Victimisation"
+      ],
+      "judge": "Employment Judge Brain",
+      "tribunal_office": "Leeds",
+      "key_principle": "Reasonable adjustments claim withdrawn; victimisation claim dismissed.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6020874/2025",
+      "case_name": "Quick v Devon County Council: 6020874/2025",
+      "claimant": "Quick",
+      "respondent": "Devon County Council",
+      "decision_date": "2026-05-08",
+      "publication_date": "2026-06-16",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2acdefd95ffddb05d4aeef/QUICK_-vs-_DEVON_COUNTY_COUNCIL_-_6020874.2025_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/quick-v-devon-county-council-6020874-slash-2025",
+      "scraped_at": "2026-12-18T23:00:54.062708+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:00:56.677982+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [],
+      "judge": "Employment Judge Oldroyd",
+      "tribunal_office": "Exeter ET",
+      "key_principle": "Claimant established disability status under Equality Act 2010 for eyesight issues and migraines.",
       "pdf_attempts": 1
     },
     {
@@ -56144,6 +56764,74 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "6019237/2024",
+      "case_name": "Mr G Owusu-Ansah v We Buy Any Car Ltd: 6019237/2024",
+      "claimant": "Mr G Owusu-Ansah",
+      "respondent": "We Buy Any Car Ltd",
+      "decision_date": "2026-05-07",
+      "publication_date": "2026-06-16",
+      "jurisdiction_codes": [
+        "Race Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2a9a7fc39255c595b506e6/Mr_Godfred_Owusu-Ansah_-vs-_We_Buy_Any_Car_Limited_-_6019237.2024_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-g-owusu-ansah-v-we-buy-any-car-ltd-6019237-slash-2024",
+      "scraped_at": "2026-12-18T23:00:41.969027+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:00:44.444636+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Race"
+      ],
+      "claim_types": [
+        "Direct Discrimination"
+      ],
+      "judge": "Employment Judge Midgley",
+      "tribunal_office": "Bristol",
+      "key_principle": "Race discrimination claim dismissed as withdrawn by claimant; unfair dismissal struck out for insufficient service.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6002662/2023",
+      "case_name": "Johnson v The Chief Constable of Dorset Police: 6002662/2023",
+      "claimant": "Johnson",
+      "respondent": "The Chief Constable of Dorset Police",
+      "decision_date": "2026-05-07",
+      "publication_date": "2026-06-16",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2acc8fd95ffddb05d4aeed/JOHNSON_-vs-_THE_CHIEF_CONSTABLE_OF_DORSET_POLICE_-_6002662.2023_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/johnson-v-the-chief-constable-of-dorset-police-6002662-slash-2023",
+      "scraped_at": "2026-12-18T23:00:49.542672+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:00:52.652792+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [],
+      "judge": "Employment Judge Oldroyd",
+      "tribunal_office": "Exeter ET",
+      "key_principle": "Claimant established disability status under Equality Act 2010 by reason of ADHD.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "3313581/2023",
       "case_name": "Mrs M McCusker v Hunters Solicitors LLP: 3313581/2023",
       "claimant": "Mrs M McCusker",
@@ -56341,6 +57029,111 @@
       "judge": "Employment Judge Benson",
       "tribunal_office": "Liverpool",
       "key_principle": "Harassment complaint related to race was not well-founded and dismissed.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6010455/2025",
+      "case_name": "Mr A Kheyre v Computershare Investor Services plc: 6010455/2025",
+      "claimant": "Mr A Kheyre",
+      "respondent": "Computershare Investor Services plc",
+      "decision_date": "2026-05-06",
+      "publication_date": "2026-06-19",
+      "jurisdiction_codes": [
+        "Religion or Belief Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/692427d5478d0bfdee197d9e/Mr_A_Kheyre_-vs-_Computershare_Investor_Services_PLC_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-a-kheyre-v-computershare-investor-services-plc-6010455-slash-2025",
+      "scraped_at": "2026-12-18T22:59:11.228938+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T22:59:14.110864+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Cadney",
+      "tribunal_office": null,
+      "key_principle": "Claimant lacking two years service cannot pursue unfair dismissal complaint under Employment Rights Act 1996.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6018638/2025",
+      "case_name": "H Alahmad v Damas Gate Wholesale: 6018638/2025",
+      "claimant": "H Alahmad",
+      "respondent": "Damas Gate Wholesale",
+      "decision_date": "2026-05-06",
+      "publication_date": "2026-06-09",
+      "jurisdiction_codes": [
+        "Race Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a22a602f56856fd11c0b09a/Hussien_Alahmad_v_Damas_Gate_wholesale_6018638_2025_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/h-alahmad-v-damas-gate-wholesale-6018638-slash-2025",
+      "scraped_at": "2026-12-18T23:02:54.217223+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:02:58.039893+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Race"
+      ],
+      "claim_types": [
+        "Direct Discrimination"
+      ],
+      "judge": "Employment Judge Alliott",
+      "tribunal_office": null,
+      "key_principle": "Race discrimination claim dismissed upon withdrawal; remaining claims struck out.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6015236/2025",
+      "case_name": "Ms C Anthony v John Lewis plc: 6015236/2025",
+      "claimant": "Ms C Anthony",
+      "respondent": "John Lewis plc",
+      "decision_date": "2026-05-06",
+      "publication_date": "2026-05-29",
+      "jurisdiction_codes": [
+        "Race Discrimination",
+        "Religion or Belief Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a181cac916cd732dcdaac5c/Ms_C_Anthony_v_John_Lewis_Plc_6015236_2025_Reserved_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/ms-c-anthony-v-john-lewis-plc-6015236-slash-2025",
+      "scraped_at": "2026-12-18T23:03:42.650506+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:03:48.824210+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Race",
+        "Religion or Belief"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Indirect Discrimination",
+        "Harassment"
+      ],
+      "judge": "Employment Judge Hyams",
+      "tribunal_office": "Watford",
+      "key_principle": "Claims presented eight months late were dismissed as outside tribunal jurisdiction on time limit grounds.",
       "pdf_attempts": 1
     },
     {
@@ -56615,6 +57408,75 @@
       "judge": "M Whitcombe",
       "tribunal_office": "Glasgow",
       "key_principle": "Claimant was not a contract worker under section 41 of the Equality Act 2010.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "1401920/2025",
+      "case_name": "A Amponsah v Principles Recruitment Care Agency Ltd: 1401920/2025",
+      "claimant": "A Amponsah",
+      "respondent": "Principles Recruitment Care Agency Ltd",
+      "decision_date": "2026-05-05",
+      "publication_date": "2026-06-11",
+      "jurisdiction_codes": [
+        "Maternity and Pregnancy Rights"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2945366d178a6fb7e3205d/Abigail_Amponsah_-vs-_Principles_Recruitment_Care_Agency_Limited_-_1401920.2025_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/a-amponsah-v-principles-recruitment-care-agency-ltd-1401920-slash-2025",
+      "scraped_at": "2026-12-18T23:01:38.988628+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:01:41.607227+00:00",
+      "outcome": "Claimant Won",
+      "total_award": 14380.67,
+      "award_breakdown": {
+        "injury_to_feelings": 6500.0,
+        "loss_of_earnings": 7304.38,
+        "other": 576.29
+      },
+      "protected_characteristics": [
+        "Pregnancy and Maternity"
+      ],
+      "claim_types": [
+        "Direct Discrimination"
+      ],
+      "judge": "D Gray-Jones",
+      "tribunal_office": "Bristol",
+      "key_principle": "Respondent's failure to respond in time resulted in judgment for unauthorized wage deductions and pregnancy discrimination.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "8002518/2025",
+      "case_name": "S Perrie v Luxury Leisure: 8002518/2025",
+      "claimant": "S Perrie",
+      "respondent": "Luxury Leisure",
+      "decision_date": "2026-05-05",
+      "publication_date": "2026-06-10",
+      "jurisdiction_codes": [
+        "Disability Discrimination",
+        "Religion or Belief Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a20322e58aae59498cb29ca/8002518.2025_-_Scott_Perrie_v_Luxury_Leisure_-_Strike_Out_Judgment_Issued_05.05.2026.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/s-perrie-v-luxury-leisure-8002518-slash-2025",
+      "scraped_at": "2026-12-18T23:02:22.359218+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:02:24.787994+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [],
+      "judge": "P O'Donnell",
+      "tribunal_office": "Employment Tribunals (Scotland)",
+      "key_principle": "Claims may be struck out for non-compliance with tribunal orders and failure to actively pursue proceedings.",
       "pdf_attempts": 1
     },
     {
@@ -57094,6 +57956,130 @@
       "tribunal_office": "Watford Employment Tribunal",
       "key_principle": "Direct race discrimination and failure to make reasonable adjustments breaches established; indirect discrimination claim dismissed.",
       "sector": "Transport"
+    },
+    {
+      "case_ref": "2308590/2020",
+      "case_name": "C Dillon v Greatstone Primary School: 2308590/2020",
+      "claimant": "C Dillon",
+      "respondent": "Greatstone Primary School",
+      "decision_date": "2026-05-02",
+      "publication_date": "2026-05-29",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a18006dc7335e2ca6daac3f/Charlotte_Dillon_v_Greatstone_Primary_School_2308590-2020_so_jud_pub.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/c-dillon-v-greatstone-primary-school-2308590-slash-2020",
+      "scraped_at": "2026-12-18T23:04:07.117318+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:04:10.296905+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Andrews",
+      "tribunal_office": null,
+      "key_principle": "Claim struck out for lack of active pursuit under Rule 38 of Employment Tribunal Procedure Rules.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "2308612/2020",
+      "case_name": "A Farrington v Long Mead Community Primary School: 2308612/2020",
+      "claimant": "A Farrington",
+      "respondent": "Long Mead Community Primary School",
+      "decision_date": "2026-05-02",
+      "publication_date": "2026-05-29",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a18025359fb7a60f827f406/Anne_Farrington_v_LongMead_Community_Primary_School_2308612-2020_so_jud_pub.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/a-farrington-v-long-mead-community-primary-school-2308612-slash-2020",
+      "scraped_at": "2026-12-18T23:04:11.706923+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:04:14.676241+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Andrews",
+      "tribunal_office": null,
+      "key_principle": "Claim struck out for lack of active pursuit under Rule 38 Employment Tribunal Procedure Rules.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "2308615/2020",
+      "case_name": "T Finch v Holy Trinity Church Of England Voluntary Aided Primary School: 2308615/2020",
+      "claimant": "T Finch",
+      "respondent": "Holy Trinity Church Of England Voluntary Aided Primary School",
+      "decision_date": "2026-05-02",
+      "publication_date": "2026-05-29",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a18072d59fb7a60f827f40b/Trudy_Finch_v_Holy_Trinity_Church_Of_England_Voluntary_Aided_Primary_School_2308615-2020_so_jud_pub.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/t-finch-v-holy-trinity-church-of-england-voluntary-aided-primary-school-2308615-slash-2020",
+      "scraped_at": "2026-12-18T23:04:16.085758+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:04:19.236721+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Andrews",
+      "tribunal_office": null,
+      "key_principle": "Claim struck out for failure to actively pursue under Rule 38 Employment Tribunal Procedure Rules 2024.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "2308874/2020",
+      "case_name": "F Downs v Viking Academy Trust: 2308874/2020",
+      "claimant": "F Downs",
+      "respondent": "Viking Academy Trust",
+      "decision_date": "2026-05-02",
+      "publication_date": "2026-05-29",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a18082165bc5f798327f443/Fiona_Downs_v_Viking_Academy_Trust_2308874-2020_so_jud_pub.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/f-downs-v-viking-academy-trust-2308874-slash-2020",
+      "scraped_at": "2026-12-18T23:04:20.679572+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:04:22.919203+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Andrews",
+      "tribunal_office": null,
+      "key_principle": "Claim struck out for want of prosecution under Rule 38 due to lack of active pursuit.",
+      "pdf_attempts": 1
     },
     {
       "case_ref": "6000038/2025",
@@ -57647,6 +58633,73 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "6015153/2024",
+      "case_name": "Mr S Rowson v XC Trains Ltd: 6015153/2024",
+      "claimant": "Mr S Rowson",
+      "respondent": "XC Trains Ltd",
+      "decision_date": "2026-05-01",
+      "publication_date": "2026-06-16",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2a9d4de50716856ed4aee0/Mr_S_Rowson_-vs-_XC_Trains_Ltd_-_6015153.2024_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-s-rowson-v-xc-trains-ltd-6015153-slash-2024",
+      "scraped_at": "2026-12-18T23:00:45.849111+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:00:48.126863+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Dawson",
+      "tribunal_office": "Southampton",
+      "key_principle": null,
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6033749/2025",
+      "case_name": "Mr W Saunders v BT plc and EE Ltd: 2407165/2023 and 6033749/2025",
+      "claimant": "Mr W Saunders",
+      "respondent": "BT plc and EE Ltd: 2407165/2023 and",
+      "decision_date": "2026-05-01",
+      "publication_date": "2026-06-08",
+      "jurisdiction_codes": [
+        "Sexual Orientation Discrimination/Transexualism",
+        "Victimisation Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a22ea8a56960b0542c0b0f9/Mr_W_Saunders_v__1__BT_Plc__2__EE_Limited_2407165.2023___6033749.2025.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-w-saunders-v-bt-plc-and-ee-ltd-2407165-slash-2023-and-6033749-slash-2025",
+      "scraped_at": "2026-12-18T23:03:14.752224+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:03:17.280345+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Sexual Orientation"
+      ],
+      "claim_types": [
+        "Harassment"
+      ],
+      "judge": "Employment Judge M Butler",
+      "tribunal_office": "Manchester",
+      "key_principle": "Harassment allegation struck out for lacking reasonable prospect of success at preliminary hearing.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "2304167/2025",
       "case_name": "Mr A Babouri v Krinkles UK Ltd (Continental Landscapes): 2304167/2025",
       "claimant": "Mr A Babouri",
@@ -57953,6 +59006,112 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "6019060/2024",
+      "case_name": "Mr L Thompson v Cepac Ltd and Page Outsourcing UK Ltd: 6019060/2024",
+      "claimant": "Mr L Thompson",
+      "respondent": "Cepac Ltd and Page Outsourcing UK Ltd",
+      "decision_date": "2026-04-30",
+      "publication_date": "2026-06-16",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2bf6301f6fa5c3377e5e88/Mr_L_Thompson_v_Cepac_Limited_and_Other_6019060-24_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-l-thompson-v-cepac-ltd-and-page-outsourcing-uk-ltd-6019060-slash-2024",
+      "scraped_at": "2026-12-18T23:01:11.801165+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:01:15.072952+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [],
+      "judge": "Employment Judge James",
+      "tribunal_office": "Sheffield",
+      "key_principle": "Reconsideration refused where claimant merely disagrees with evaluative decisions already properly considered.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "1406039/2023",
+      "case_name": "F v G: 1406039/2023",
+      "claimant": "F",
+      "respondent": "G",
+      "decision_date": "2026-04-30",
+      "publication_date": "2026-06-11",
+      "jurisdiction_codes": [
+        "Disability Discrimination",
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a29437ce371d9d2c0052be1/F_-vs-_G_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/f-v-g-1406039-slash-2023",
+      "scraped_at": "2026-12-18T23:01:33.862098+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:01:37.578025+00:00",
+      "outcome": "Claimant Won",
+      "total_award": 4903.31,
+      "award_breakdown": {
+        "injury_to_feelings": 4000.0,
+        "loss_of_earnings": null,
+        "other": 903.31
+      },
+      "protected_characteristics": [
+        "Sex"
+      ],
+      "claim_types": [
+        "Harassment",
+        "Direct Discrimination",
+        "Victimisation"
+      ],
+      "judge": "Employment Judge Self",
+      "tribunal_office": "Southampton",
+      "key_principle": "Claimant succeeded on one harassment claim but failed on victimisation and direct discrimination claims.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6005072/2024",
+      "case_name": "Mrs J Bell v The Granary@T.V Ltd: 6005072/2024",
+      "claimant": "Mrs J Bell",
+      "respondent": "The Granary@T.V Ltd",
+      "decision_date": "2026-04-30",
+      "publication_date": "2026-06-10",
+      "jurisdiction_codes": [
+        "Age Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a282d216d178a6fb7e31fa8/Mrs_J_Bell_v_The_Granary__T.V_Limited_6005072-2024_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mrs-j-bell-v-the-granary-at-t-dot-v-ltd-6005072-slash-2024",
+      "scraped_at": "2026-12-18T23:02:17.341377+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:02:20.936535+00:00",
+      "outcome": "Claimant Won",
+      "total_award": 15878.82,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": 15588.07,
+        "other": 290.25
+      },
+      "protected_characteristics": [
+        "Age"
+      ],
+      "claim_types": [
+        "Direct Discrimination"
+      ],
+      "judge": "Employment Judge Childe",
+      "tribunal_office": "Newcastle",
+      "key_principle": "Unauthorised wage deductions and unfair dismissal claims succeeded; age discrimination claim dismissed.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "6001187/2025",
       "case_name": "Ms A Liu v TLAM Ltd: 6001187/2025",
       "claimant": "Ms A Liu",
@@ -58231,6 +59390,135 @@
       "judge": "Employment Judge Hyams",
       "tribunal_office": "Watford",
       "key_principle": "Employer liable for harassment based on sex and marital status, and unlawful wage deduction for notice pay.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "8001916/2025",
+      "case_name": "Mrs L Jeruseviciene v Hollytree Childcare Ltd: 8001916/2025",
+      "claimant": "Mrs L Jeruseviciene",
+      "respondent": "Hollytree Childcare Ltd",
+      "decision_date": "2026-04-29",
+      "publication_date": "2026-06-17",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a31458e141f0690ad5fa417/Mrs_L_Jeruseviciene_v_Hollytree_Childcare_Limited_-_8001916.2025_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mrs-l-jeruseviciene-v-hollytree-childcare-ltd-8001916-slash-2025",
+      "scraped_at": "2026-12-18T23:00:34.237406+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:00:40.556607+00:00",
+      "outcome": "Claimant Won",
+      "total_award": 97.5,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": 97.5
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Employment Judge O'Donnell",
+      "tribunal_office": "Employment Tribunals (Scotland)",
+      "key_principle": "Unauthorised wage deductions must be repaid even when discrimination claims fail on merits.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "2308245/2020",
+      "case_name": "K Cloonan v Saint Gabriels College: 2308245/2020",
+      "claimant": "K Cloonan",
+      "respondent": "Saint Gabriels College",
+      "decision_date": "2026-04-29",
+      "publication_date": "2026-05-29",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a17fad959fb7a60f827f401/Kadie_Cloonan_v_Saint_Gabriels_College_2308245-2020_so_jud_pub.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/k-cloonan-v-saint-gabriels-college-2308245-slash-2020",
+      "scraped_at": "2026-12-18T23:03:54.332405+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:03:57.439061+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Andrews",
+      "tribunal_office": null,
+      "key_principle": "Claim struck out for failure to actively pursue under Rule 38.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "2308584/2020",
+      "case_name": "J Dawkins v Dover Christ Church Academy: 2308584/2020",
+      "claimant": "J Dawkins",
+      "respondent": "Dover Christ Church Academy",
+      "decision_date": "2026-04-29",
+      "publication_date": "2026-05-29",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a17fb8565bc5f798327f434/James_Dawkins_v_Dover_Christ_Church_Academy_2308584-2020_so_jud_pub.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/j-dawkins-v-dover-christ-church-academy-2308584-slash-2020",
+      "scraped_at": "2026-12-18T23:03:58.854586+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:04:02.008946+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Andrews",
+      "tribunal_office": null,
+      "key_principle": "Claim struck out for want of prosecution under Rule 38 for lack of active pursuit.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "2308585/2020",
+      "case_name": "C Sewitt v Dover Christ Church Academy: 2308585/2020",
+      "claimant": "C Sewitt",
+      "respondent": "Dover Christ Church Academy",
+      "decision_date": "2026-04-29",
+      "publication_date": "2026-05-29",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a17fc24b95db968c8f3bb67/C_Sewitt_v_Dover_Christ_Church_Academy_2308585-2020_so_jud_pub.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/c-sewitt-v-dover-christ-church-academy-2308585-slash-2020",
+      "scraped_at": "2026-12-18T23:04:03.454910+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:04:05.703104+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Andrews",
+      "tribunal_office": null,
+      "key_principle": "Claim struck out for want of prosecution under Rule 38 of Employment Tribunal Procedure Rules 2024.",
       "pdf_attempts": 1
     },
     {
@@ -58673,6 +59961,171 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "2308654/2020",
+      "case_name": "E Hughes v Brook Community Primary School: 2308654/2020",
+      "claimant": "E Hughes",
+      "respondent": "Brook Community Primary School",
+      "decision_date": "2026-04-28",
+      "publication_date": "2026-05-29",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a17f8e659fb7a60f827f3fd/Elizabeth_Hughes_v_Brook_Community_Primary_School_2308654-2020_so_jud_pub.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/e-hughes-v-brook-community-primary-school-2308654-slash-2020",
+      "scraped_at": "2026-12-18T23:03:50.531253+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:03:52.797214+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Andrews",
+      "tribunal_office": null,
+      "key_principle": "Claim struck out for failure to actively pursue under Employment Tribunal Procedure Rules.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "3202068/2024",
+      "case_name": "Ms S Cole  v Lidl Great Britain Ltd: 3202068/2024",
+      "claimant": "Ms S Cole",
+      "respondent": "Lidl Great Britain Ltd",
+      "decision_date": "2026-04-28",
+      "publication_date": "2026-05-28",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a17115f916cd732dcdaac1a/Ms_Sarah_Cole_v_Lidl_Great_Britain_Ltd_-_3202068_2024_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/ms-s-cole-v-lidl-great-britain-ltd-3202068-slash-2024",
+      "scraped_at": "2026-12-18T23:04:29.089883+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:04:31.377529+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Park",
+      "tribunal_office": "East London Hearing Centre",
+      "key_principle": "Unfair dismissal claim dismissed; claimant's claim not well founded.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "1308407/2022",
+      "case_name": "Dr M Jain and Dr A Dev v George Eliot Hospitals NHS Trust and Dr C Free: 1308492/2022 and 1308407/2022",
+      "claimant": "Dr M Jain and Dr A Dev",
+      "respondent": "George Eliot Hospitals NHS Trust and Dr C Free: 1308492/2022 and",
+      "decision_date": "2026-04-28",
+      "publication_date": "2026-05-28",
+      "jurisdiction_codes": [
+        "Race Discrimination",
+        "Religion or Belief Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a16f2ec050971fbebf3bb1e/Mukta_Jain___Asha_Dev__v_George_Eliot_Hospital_NHS_Trust___Catherine_Free_-_Judgment_-1308407.2022___1308492.2022.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/dr-m-jain-and-dr-a-dev-v-george-eliot-hospitals-nhs-trust-and-dr-c-free-1308492-slash-2022-and-1308407-slash-2022",
+      "scraped_at": "2026-12-18T23:05:01.725364+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:05:20.638242+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Race",
+        "Religion or Belief"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Victimisation",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Employment Judge Meichen",
+      "tribunal_office": "Birmingham",
+      "key_principle": "Protected disclosure claims dismissed; discrimination claims withdrawn late by claimants.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6000357/2025",
+      "case_name": "Y Zitouche v KSK Logistics Ltd: 6000357/2025",
+      "claimant": "Y Zitouche",
+      "respondent": "KSK Logistics Ltd",
+      "decision_date": "2026-04-28",
+      "publication_date": "2026-05-27",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a0ee158e0994f7c13d7b466/Youcef_Zitouche_v_KSK_Logistics_Ltd_6000357_2025_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/y-zitouche-v-ksk-logistics-ltd-6000357-slash-2025",
+      "scraped_at": "2026-12-18T23:05:22.046121+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:05:26.420234+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [],
+      "judge": "Employment Judge Alliott",
+      "tribunal_office": "Watford Employment Tribunal",
+      "key_principle": "Time limit extension granted where claimant attempted claim within primary period but submitted to wrong tribunal.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6026367/2025",
+      "case_name": "N White v Demipower Ltd: 6026367/2025",
+      "claimant": "N White",
+      "respondent": "Demipower Ltd",
+      "decision_date": "2026-04-28",
+      "publication_date": "2026-05-27",
+      "jurisdiction_codes": [
+        "Age Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/69849010a3cfa2208f06b4ec/6026367.2025_N_White_v_Demipower_Ltd_Part_SO_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/n-white-v-demipower-ltd-6026367-slash-2025",
+      "scraped_at": "2026-12-18T23:05:37.802513+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:05:41.106041+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Povey",
+      "tribunal_office": null,
+      "key_principle": "Unfair dismissal claim struck out where claimant lacked two years' service required by statute.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "3311481/2024",
       "case_name": "Mr B Gager v Parkdean Resorts UK Ltd: 3311481/2024",
       "claimant": "Mr B Gager",
@@ -59024,6 +60477,77 @@
       "judge": "Employment Judge Alliott",
       "tribunal_office": "Watford",
       "key_principle": null
+    },
+    {
+      "case_ref": "6013924/2024",
+      "case_name": "Mrs R Dhillon v University of Greenwich: 6013924/2024",
+      "claimant": "Mrs R Dhillon",
+      "respondent": "University of Greenwich",
+      "decision_date": "2026-04-27",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Disability Discrimination",
+        "Race Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a0ec541065847719dd7b438/Mrs_Ravinder_Dhillon_v_University_of_Greenwich_6013924-2024_Judgment_28-04-2026.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mrs-r-dhillon-v-university-of-greenwich-6013924-slash-2024",
+      "scraped_at": "2026-12-18T23:06:24.131363+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:06:28.038948+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [],
+      "judge": "Employment Judge Liz Ord",
+      "tribunal_office": "Croydon",
+      "key_principle": "ADHD claimant failed to demonstrate substantial adverse effect on normal day-to-day activities for disability status.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6012029/2024",
+      "case_name": "Mr R Venugopal v One Stop Stores Ltd: 6012029/2024",
+      "claimant": "Mr R Venugopal",
+      "respondent": "One Stop Stores Ltd",
+      "decision_date": "2026-04-27",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Race Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/699884c29f2f510ba1d0b9fa/Mr_Ravichandran_Venugopal_v_One_Stop_Stores_Limited_6012029.2024_PPH_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-r-venugopal-v-one-stop-stores-ltd-6012029-slash-2024",
+      "scraped_at": "2026-12-18T23:06:29.731388+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:06:34.277556+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Race"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Harassment",
+        "Victimisation"
+      ],
+      "judge": "Employment Judge Young",
+      "tribunal_office": "Watford Employment Tribunal",
+      "key_principle": "Strike out refused where case poorly pleaded by litigant in person; caution required before dismissing discrimination claims.",
+      "pdf_attempts": 1
     },
     {
       "case_ref": "3304194/2020",
@@ -59536,6 +61060,68 @@
       "sector": "Education"
     },
     {
+      "case_ref": "2308475/2020",
+      "case_name": "E Richards v Swale Academies Trust: 2308475/2020",
+      "claimant": "E Richards",
+      "respondent": "Swale Academies Trust",
+      "decision_date": "2026-04-25",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a0ebd4e9c0df135284ec76a/E_Richards_v_Swale_Academies_Trust_2308475-2020_so_jud_pub.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/e-richards-v-swale-academies-trust-2308475-slash-2020",
+      "scraped_at": "2026-12-18T23:06:15.020747+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:06:18.150737+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Andrews",
+      "tribunal_office": null,
+      "key_principle": "Claim struck out for want of prosecution under Rule 38 for failure to actively pursue.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "2308495/2020",
+      "case_name": "T Boushall v Folkestone St Mary's Church Of England Primary Academy: 2308495/2020",
+      "claimant": "T Boushall",
+      "respondent": "Folkestone St Mary's Church Of England Primary Academy",
+      "decision_date": "2026-04-25",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a0ebebdf71ef78abbd59d3a/Tonya_Boushall_v_Folkestone_St_Mary_s_Church_of_England_Primary_Academy_2308495-2020_so_jud_pub.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/t-boushall-v-folkestone-st-marys-church-of-england-primary-academy-2308495-slash-2020",
+      "scraped_at": "2026-12-18T23:06:19.562825+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:06:22.723168+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Andrews",
+      "tribunal_office": null,
+      "key_principle": "Claim struck out for lack of active pursuit under Rule 38 of tribunal procedure rules.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "1402366/2024",
       "case_name": "Miss N S Holloway v Winchester City Council: 1402366/2024",
       "claimant": "Miss N S Holloway",
@@ -60046,6 +61632,111 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "6023026/2024",
+      "case_name": "Mr J Laslett v James Calvert Spence College: 6023026/2024",
+      "claimant": "Mr J Laslett",
+      "respondent": "James Calvert Spence College",
+      "decision_date": "2026-04-24",
+      "publication_date": "2026-06-09",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2290188e85b4e5346abfb3/Mr_J_Laslett_v_James_Calvert_Spence_College_6023026-24_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-j-laslett-v-james-calvert-spence-college-6023026-slash-2024",
+      "scraped_at": "2026-12-18T23:02:26.183128+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:02:29.572334+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Employment Judge Childe",
+      "tribunal_office": "Newcastle",
+      "key_principle": "Disability-related claims of unfavourable treatment and failure to make reasonable adjustments were dismissed as not well-founded.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "1401626/2024",
+      "case_name": "Mr F Okorie v Bosun Care Ltd: 1401303/2024 and 1401626/2024",
+      "claimant": "Mr F Okorie",
+      "respondent": "Bosun Care Ltd: 1401303/2024 and",
+      "decision_date": "2026-04-24",
+      "publication_date": "2026-05-27",
+      "jurisdiction_codes": [
+        "Race Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a0f277f5e28c5cac81cf01b/Mr_F_Okorie_-vs-_Bosun_Care_Ltd_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-f-okorie-v-bosun-care-ltd-1401303-slash-2024-and-1401626-slash-2024",
+      "scraped_at": "2026-12-18T23:05:32.737052+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:05:36.390600+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Race"
+      ],
+      "claim_types": [
+        "Direct Discrimination"
+      ],
+      "judge": "Employment Judge Ferguson",
+      "tribunal_office": "Bristol Employment Tribunal",
+      "key_principle": "Race discrimination complaints not well-founded; unfair and wrongful dismissal claims dismissed.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "2304181/2024",
+      "case_name": "Ms Mollel v Surrey Partnership Care Ltd and Ms D E Mutsi: 2304181/2024",
+      "claimant": "Ms Mollel",
+      "respondent": "Surrey Partnership Care Ltd and Ms D E Mutsi",
+      "decision_date": "2026-04-24",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Race Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a103db729bb11891b1cf071/Ms_Mollel_v_1__Surrey_Partnership_Care_Ltd_2__Ms_Deborah_Esther_Mutsi_2304181-2024_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/ms-mollel-v-surrey-partnership-care-ltd-and-ms-d-e-mutsi-2304181-slash-2024",
+      "scraped_at": "2026-12-18T23:07:16.293613+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:07:19.865592+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Race"
+      ],
+      "claim_types": [
+        "Direct Discrimination"
+      ],
+      "judge": "Employment Judge Hart",
+      "tribunal_office": "London South",
+      "key_principle": "Employment status determinations and threshold decisions on which claims proceed to substantive hearing.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "3300056/2025",
       "case_name": "Ms F Haddon v The Disabilities Trust T/a Brainkind and I Aldred: 3300056/2025",
       "claimant": "Ms F Haddon",
@@ -60455,6 +62146,182 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "8002569/2025",
+      "case_name": "Mr S Sherry v Arnold Clark Automobiles Ltd: 8002569/2025",
+      "claimant": "Mr S Sherry",
+      "respondent": "Arnold Clark Automobiles Ltd",
+      "decision_date": "2026-04-23",
+      "publication_date": "2026-06-17",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2aa70ac39255c595b50701/Mr_S_Sherry_v_Arnold_Clark_Automobiles_Limited_-_8002569.2025_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-s-sherry-v-arnold-clark-automobiles-ltd-8002569-slash-2025",
+      "scraped_at": "2026-12-18T23:00:18.715863+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:00:22.470269+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "S MacLean",
+      "tribunal_office": "Glasgow",
+      "key_principle": "Disability requires substantial adverse effect on day-to-day activities lasting or likely to last 12 months.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "8002218/2025",
+      "case_name": "K Gould v McQueens Dairies Ltd: 8002218/2025",
+      "claimant": "K Gould",
+      "respondent": "McQueens Dairies Ltd",
+      "decision_date": "2026-04-23",
+      "publication_date": "2026-06-17",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2aa9bdd95ffddb05d4aec3/K_Gould_v_McQueens_Dairies_Ltd_-_8002218.2025_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/k-gould-v-mcqueens-dairies-ltd-8002218-slash-2025",
+      "scraped_at": "2026-12-18T23:00:23.878112+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:00:27.187224+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "M Whitcombe",
+      "tribunal_office": "Employment Tribunals (Scotland)",
+      "key_principle": "Claims may be struck out for failure to actively pursue where claimant ignores warnings and contact attempts.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "8002968/2025",
+      "case_name": "Mr S Russell v Aberdeen City Council: 8002968/2025",
+      "claimant": "Mr S Russell",
+      "respondent": "Aberdeen City Council",
+      "decision_date": "2026-04-23",
+      "publication_date": "2026-06-17",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2aacd7e50716856ed4af05/Mr_S_Russell_v_Aberdeen_City_Council_-_8002968.2025_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-s-russell-v-aberdeen-city-council-8002968-slash-2025",
+      "scraped_at": "2026-12-18T23:00:28.593958+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:00:32.827056+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Sex"
+      ],
+      "claim_types": [
+        "Indirect Discrimination"
+      ],
+      "judge": "A Kemp",
+      "tribunal_office": "Aberdeen",
+      "key_principle": "The act of discrimination occurs when done, not when communicated to the claimant.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6028064/2025",
+      "case_name": "Mr L Bennett v Kwik Fit (GB) Ltd: 6028064/2025",
+      "claimant": "Mr L Bennett",
+      "respondent": "Kwik Fit (GB) Ltd",
+      "decision_date": "2026-04-23",
+      "publication_date": "2026-06-11",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a29768015f2a70fac7e5cf4/6028064.2025_L_Bennett_v_Kwik_Fit__GB__Ltd_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-l-bennett-v-kwik-fit-gb-ltd-6028064-slash-2025",
+      "scraped_at": "2026-12-18T23:01:43.013367+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:01:45.634592+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "C Grubb",
+      "tribunal_office": "Wales Employment Tribunal",
+      "key_principle": "Claimant failed to establish protected disclosure, unfair dismissal, discrimination or reasonable adjustment claims.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6007677/2024",
+      "case_name": "Ms Marwaha v British Council: 6007677/2024",
+      "claimant": "Ms Marwaha",
+      "respondent": "British Council",
+      "decision_date": "2026-04-23",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Race Discrimination",
+        "Religion or Belief Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a102c860a1a96d9418d27d5/Ms_Marwaha_v_British_Council_-_6007677_2024_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/ms-marwaha-v-british-council-6007677-slash-2024",
+      "scraped_at": "2026-12-18T23:07:11.320203+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:07:14.876466+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Race",
+        "Religion or Belief"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Harassment",
+        "Victimisation"
+      ],
+      "judge": "Employment Judge Howden-Evans",
+      "tribunal_office": "East London Hearing Centre",
+      "key_principle": "All claims of unfair dismissal, discrimination, harassment and victimisation were dismissed as not well-founded.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "6011948/2024",
       "case_name": "N McCarthy v F W Meggitt & Co Ltd also known as KMC Legal: 6011948/2024",
       "claimant": "N McCarthy",
@@ -60793,6 +62660,74 @@
       "judge": "Employment Judge Heath",
       "tribunal_office": "London South",
       "key_principle": "Race discrimination complaint dismissed as not well-founded after breach of contract claim withdrawn.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "2500131/2025",
+      "case_name": "D Pouton v Royal Mail Group Ltd: 2500131/2025",
+      "claimant": "D Pouton",
+      "respondent": "Royal Mail Group Ltd",
+      "decision_date": "2026-04-22",
+      "publication_date": "2026-06-09",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2292d5f56856fd11c0b08c/D_Pouton_v_Royal_Mail_Group_Limited_2500131-25_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/d-pouton-v-royal-mail-group-ltd-2500131-slash-2025",
+      "scraped_at": "2026-12-18T23:02:30.972834+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:02:34.539398+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination"
+      ],
+      "judge": "Employment Judge Aspden",
+      "tribunal_office": "Newcastle",
+      "key_principle": "Public interest disclosure and disability discrimination claims dismissed for lack of jurisdiction.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "",
+      "case_name": "Mrs C Holmes v Carnival plc: 6009408/2024 and Others",
+      "claimant": "Mrs C Holmes",
+      "respondent": "Carnival plc: 6009408/2024 and Others",
+      "decision_date": "2026-04-22",
+      "publication_date": "2026-05-27",
+      "jurisdiction_codes": [
+        "Disability Discrimination",
+        "Race Discrimination",
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a0f1d715e28c5cac81cf002/Mrs_Catherine_Holmes_-vs-_Carnival_PLC_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mrs-c-holmes-v-carnival-plc-6009408-slash-2024-and-others",
+      "scraped_at": "2026-12-18T23:05:27.831595+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:05:31.327960+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Lambert",
+      "tribunal_office": "Bristol Employment Tribunal",
+      "key_principle": "Tribunal lacks jurisdiction to hear discrimination claims filed outside the statutory time limit.",
       "pdf_attempts": 1
     },
     {
@@ -61311,6 +63246,41 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "8000089/2025",
+      "case_name": "Mr S Findlay v Glasgow Life: 8000089/2025",
+      "claimant": "Mr S Findlay",
+      "respondent": "Glasgow Life",
+      "decision_date": "2026-04-21",
+      "publication_date": "2026-06-04",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2048b531d692299df80d2f/Mr_S_Findlay_v_Glasgow_Life_-_8000089.2025_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-s-findlay-v-glasgow-life-8000089-slash-2025",
+      "scraped_at": "2026-12-18T23:03:18.689355+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:03:24.531145+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Employment Judge McManus",
+      "tribunal_office": "Glasgow",
+      "key_principle": "Amendment to introduce new protected disclosure claim refused; timing and lack of prior notice precluded fair opportunity for respondent.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "3305020/2024",
       "case_name": "Mr A Mugarura v Nightingale Residential Care Home Ltd: 3305020/2024",
       "claimant": "Mr A Mugarura",
@@ -61690,6 +63660,80 @@
       "tribunal_office": "Glasgow",
       "key_principle": "Claimant established disability status under Equality Act 2010 section 6 for cancer and interstitial cystitis.",
       "sector": "Charity or Third Sector"
+    },
+    {
+      "case_ref": "8001011/2025",
+      "case_name": "Ms L O’Hara v The Royal Zoological Society of Scotland and Others: 8001011/2025",
+      "claimant": "Ms L O’Hara",
+      "respondent": "The Royal Zoological Society of Scotland and Others",
+      "decision_date": "2026-04-20",
+      "publication_date": "2026-06-03",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2025b4730aece621f09883/Ms_L_O__Hara_v_The_Royal_Zoological_Society_of_Scotland_-_8001011.2025_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/ms-l-ohara-v-the-royal-zoological-society-of-scotland-and-others-8001011-slash-2025",
+      "scraped_at": "2026-12-18T23:03:25.945986+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:03:36.234999+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Indirect Discrimination",
+        "Harassment",
+        "Victimisation",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Employment Judge Campbell",
+      "tribunal_office": "Edinburgh",
+      "key_principle": "All disability discrimination and whistleblowing claims dismissed on their merits after full hearing.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "2304398/2022",
+      "case_name": "Mr P Magaji v OCS Group UK Ltd: 2304398/2022",
+      "claimant": "Mr P Magaji",
+      "respondent": "OCS Group UK Ltd",
+      "decision_date": "2026-04-20",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a102bd09819be865f421c7e/Mr_Paul_Magaji_v_OCS_Group_UK_Limited_-_2304398_2022_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-p-magaji-v-ocs-group-uk-ltd-2304398-slash-2022",
+      "scraped_at": "2026-12-18T23:07:02.421013+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:07:09.908105+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Employment Judge L Townley",
+      "tribunal_office": "East London Hearing Centre",
+      "key_principle": "Disability discrimination claims dismissed where occupational health assessments found claimant unfit for work.",
+      "pdf_attempts": 1
     },
     {
       "case_ref": "6016792/2025",
@@ -62623,6 +64667,42 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "6041302/2025",
+      "case_name": "Mr W Nation v LKQ Group UK Ltd: 6041302/2025",
+      "claimant": "Mr W Nation",
+      "respondent": "LKQ Group UK Ltd",
+      "decision_date": "2026-04-16",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Disability Discrimination",
+        "Race Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a02e5d22a6137e93226b9f8/Mr_Wezley_Nation_v_LKQ_Group_UK_Limited_6041302_2025_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-w-nation-v-lkq-group-uk-ltd-6041302-slash-2025",
+      "scraped_at": "2026-12-18T23:06:05.836873+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:06:08.565928+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Isabel Manley",
+      "tribunal_office": null,
+      "key_principle": "Procedural order requiring claimant to clarify disability discrimination claim and provide medical evidence.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "2500314/2026",
       "case_name": "Mr A Mullen v Baker Hughes Energy Technology UK Ltd: 2500313/2026 and 2500314/2026",
       "claimant": "Mr A Mullen",
@@ -63186,6 +65266,46 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "8001287/2025",
+      "case_name": "C Johnston v The City of Edinburgh Council: 8001287/2025",
+      "claimant": "C Johnston",
+      "respondent": "The City of Edinburgh Council",
+      "decision_date": "2026-04-15",
+      "publication_date": "2026-06-17",
+      "jurisdiction_codes": [
+        "Sex Discrimination",
+        "Victimisation Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a3112f2a3674dfd3eb50950/8001287.2025_-_Christina_Johnston_v_The_City_of_Edinburgh_Council_-_Judgment_Issued_30.04.2026.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/c-johnston-v-the-city-of-edinburgh-council-8001287-slash-2025",
+      "scraped_at": "2026-12-18T23:00:05.927800+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:00:12.815263+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Sex",
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Harassment",
+        "Victimisation",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "J G d'Inverno",
+      "tribunal_office": "Edinburgh",
+      "key_principle": "Procedural determination on whether claimant has leave to amend claims; substantive merits not determined.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "6014831/2024",
       "case_name": "Miss M Szawica v B Braun Sterilog Ltd and Synergy Health (UK) Ltd T/a Steris Instrument Processing: 6014831/2024",
       "claimant": "Miss M Szawica",
@@ -63685,6 +65805,41 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "2402723/2024",
+      "case_name": "Ms R B Ellwood v Jintana Ltd: 2402723/2024",
+      "claimant": "Ms R B Ellwood",
+      "respondent": "Jintana Ltd",
+      "decision_date": "2026-04-13",
+      "publication_date": "2026-06-10",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2279bf56960b0542c0b075/Ms_R_Baker_Ellwood_v_Jintana_Limited_-__2402723_2024_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/ms-r-b-ellwood-v-jintana-ltd-2402723-slash-2024",
+      "scraped_at": "2026-12-18T23:02:00.112838+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:02:04.068943+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Sex"
+      ],
+      "claim_types": [
+        "Direct Discrimination"
+      ],
+      "judge": "Employment Judge A Johnson",
+      "tribunal_office": "Liverpool",
+      "key_principle": "Section 38 Employment Act 2002 does not apply to section 11 ERA 1996 complaints about written statements of employment particulars.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "6010081/2024",
       "case_name": "C Page v The Benjamin Foundation: 6010081/2024",
       "claimant": "C Page",
@@ -64090,6 +66245,41 @@
       "tribunal_office": null,
       "key_principle": "Claims may be struck out for lack of active pursuit without response to warning.",
       "sector": "Education"
+    },
+    {
+      "case_ref": "6003256/2024",
+      "case_name": "Mr V Coles v First Group plc: 6003256/2024",
+      "claimant": "Mr",
+      "respondent": "Coles v First Group plc",
+      "decision_date": "2026-04-11",
+      "publication_date": "2026-05-28",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a16b7e60a1a96d9418d28e9/Mr_V_Coles_-vs-_First_Group_PLC_-_6003256.2024_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-v-coles-v-first-group-plc-6003256-slash-2024",
+      "scraped_at": "2026-12-18T23:04:24.348364+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:04:27.687426+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination"
+      ],
+      "judge": "Employment Judge Youngs",
+      "tribunal_office": null,
+      "key_principle": "Relief from sanctions granted for disability discrimination claims despite non-compliance with Unless Order where interests of justice justify.",
+      "pdf_attempts": 1
     },
     {
       "case_ref": "3307104/2023",
@@ -64645,6 +66835,77 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "2401912/2024",
+      "case_name": "Mr M Chaloner v DL Insurance Services Ltd: 2401912/2024",
+      "claimant": "Mr M Chaloner",
+      "respondent": "DL Insurance Services Ltd",
+      "decision_date": "2026-04-10",
+      "publication_date": "2026-06-09",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a22788de13080622db386b8/Mr_M_Chaloner_v_DL_Insurance_Services_Limited_-_2401912_2024_-_Reserved.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-m-chaloner-v-dl-insurance-services-ltd-2401912-slash-2024",
+      "scraped_at": "2026-12-18T23:02:36.664004+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:02:47.944303+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Phil Allen",
+      "tribunal_office": "Manchester",
+      "key_principle": "Unfair dismissal and disability discrimination claims dismissed; respondent proved fair dismissal procedures.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6018518/2025",
+      "case_name": "Mr K Thornhill v Ingram Content Group UK Ltd: 6018518/2025",
+      "claimant": "Mr K Thornhill",
+      "respondent": "Ingram Content Group UK Ltd",
+      "decision_date": "2026-04-10",
+      "publication_date": "2026-06-09",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a22aa418e85b4e5346abfca/Kegan_Thornhill_v_Ingram_Content_Group_UK_Limited_6018518-2025_judgment_and_reasons.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-k-thornhill-v-ingram-content-group-uk-ltd-6018518-slash-2025",
+      "scraped_at": "2026-12-18T23:02:59.448463+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:03:03.343997+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination"
+      ],
+      "judge": "Employment Judge Tynan",
+      "tribunal_office": "Cambridge",
+      "key_principle": "Claim dismissed under Rule 47 for claimant's non-attendance without satisfactory explanation despite adequate notice.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "6020399/2025",
       "case_name": "K Parker v Britsafe Ltd: 6008452/2025 and 6020399/2025",
       "claimant": "K Parker",
@@ -64809,6 +67070,80 @@
       "tribunal_office": null,
       "key_principle": "Bare assertions of discrimination without evidential foundation cannot succeed.",
       "sector": "Healthcare"
+    },
+    {
+      "case_ref": "4107466/2023",
+      "case_name": "Mr R Drewniaczyk v The Chief Constable of the Police Service of Scotland: 4107466/2023",
+      "claimant": "Mr R Drewniaczyk",
+      "respondent": "The Chief Constable of the Police Service of Scotland",
+      "decision_date": "2026-04-09",
+      "publication_date": "2026-05-28",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a16ed249819be865f421dc1/4107466.2023_-_Mr_R_Drewniaczyk_v_The_Chief_Constable_of_the_Police_Service_of_Scotland_-_Judgment_Issued_09.04.2026.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-r-drewniaczyk-v-the-chief-constable-of-the-police-service-of-scotland-4107466-slash-2023",
+      "scraped_at": "2026-12-18T23:04:32.796656+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:04:47.746434+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Harassment",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Employment Judge Murphy",
+      "tribunal_office": "Glasgow",
+      "key_principle": "Time-barred discrimination claims lack jurisdiction; timely claims lack merit on evidence.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "1804327/2023",
+      "case_name": "Mr C Hare and Mrs B Hare v James Hare Ltd and Ms S Hare: 1804326/2023 and 1804327/2023",
+      "claimant": "Mr C Hare and Mrs B Hare",
+      "respondent": "James Hare Ltd and Ms S Hare: 1804326/2023 and",
+      "decision_date": "2026-04-09",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a0d5f22229555d0fe8268c2/Mr_Charles_Hare___Mrs_Bianca_Hare_v__1_James_Hare_Limited___2_Ms_Saffron_Hare1804326-2023___1804327-2023.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-c-hare-and-mrs-b-hare-v-james-hare-ltd-and-ms-s-hare-1804326-slash-2023-and-1804327-slash-2023",
+      "scraped_at": "2026-12-18T23:06:41.428869+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:06:48.131635+00:00",
+      "outcome": "Claimant Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability",
+        "Marriage and Civil Partnership"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Employment Judge Singh",
+      "tribunal_office": "Leeds Employment Tribunal",
+      "key_principle": "Unfair dismissal succeeds where employer removes employee from payroll without proper authority or procedure.",
+      "pdf_attempts": 1
     },
     {
       "case_ref": "6002495/2025",
@@ -65368,6 +67703,41 @@
       "judge": "Employment Judge Sharp",
       "tribunal_office": null,
       "key_principle": "Claim struck out for non-compliance with tribunal orders and lack of active pursuit.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "1800625/2025",
+      "case_name": "Mr K N Sajjad v Fairfield School of Business Ltd: 1800625/2025",
+      "claimant": "Mr K N Sajjad",
+      "respondent": "Fairfield School of Business Ltd",
+      "decision_date": "2026-04-07",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Religion or Belief Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a0d614bfcae986635db923d/Mr_K_N_Sajjad_v_Fairfield_School_of_Business_Ltd_-1800625.2025.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-k-n-sajjad-v-fairfield-school-of-business-ltd-1800625-slash-2025",
+      "scraped_at": "2026-12-18T23:06:49.836625+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:06:55.507801+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Religion or Belief"
+      ],
+      "claim_types": [
+        "Direct Discrimination"
+      ],
+      "judge": "Employment Judge Brain",
+      "tribunal_office": "Sheffield",
+      "key_principle": "Direct discrimination claims based on religion require evidence substantiating differential treatment, not mere suspicion.",
       "pdf_attempts": 1
     },
     {
@@ -66250,6 +68620,42 @@
       "sector": "Healthcare"
     },
     {
+      "case_ref": "",
+      "case_name": "Mr B Aro v Commsec Ltd: 2403483/2024 and Others",
+      "claimant": "Mr B Aro",
+      "respondent": "Commsec Ltd: 2403483/2024 and Others",
+      "decision_date": "2026-04-01",
+      "publication_date": "2026-05-28",
+      "jurisdiction_codes": [
+        "Race Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/69a2d4e17c38c872a3cd47e1/Mr_B_Aro_v_Commsec_Security_Ltd_2403483_2024.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-b-aro-v-commsec-ltd-2403483-slash-2024-and-others",
+      "scraped_at": "2026-12-18T23:04:49.170690+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:04:54.189157+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Race"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Victimisation"
+      ],
+      "judge": "Employment Judge Bunting",
+      "tribunal_office": "Manchester",
+      "key_principle": "Strike out applications in discrimination cases succeed only in clearest cases after full facts determined.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "8001730/2025",
       "case_name": "P Macdonald v Computershare Technology Services (UK) Ltd: 8001730/2025",
       "claimant": "P Macdonald",
@@ -66558,6 +68964,42 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "2404698/2024",
+      "case_name": "Mr R Oliver v Gala Contract Upholstery Ltd: 2404698/2024",
+      "claimant": "Mr R Oliver",
+      "respondent": "Gala Contract Upholstery Ltd",
+      "decision_date": "2026-03-31",
+      "publication_date": "2026-05-28",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a16cdc329bb11891b1cf1b3/Mr_R_Oliver_v_Gala_Contract_Upholstery_Ltd_2404698_2024.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-r-oliver-v-gala-contract-upholstery-ltd-2404698-slash-2024",
+      "scraped_at": "2026-12-18T23:04:55.617014+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:05:00.314541+00:00",
+      "outcome": "Claimant Won",
+      "total_award": 60132.92,
+      "award_breakdown": {
+        "injury_to_feelings": 14000.0,
+        "loss_of_earnings": 20752.46,
+        "other": 25380.46
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Employment Judge M Butler",
+      "tribunal_office": "Manchester Employment Tribunal",
+      "key_principle": "Unfavourable treatment arising from disability and unfair dismissal upheld; ACAS Code breach warranted 25% uplift.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "6021710/2024",
       "case_name": "Ms N D Vasileva v Nourish Contract Catering Ltd: 6021710/2024",
       "claimant": "Ms N D Vasileva",
@@ -66794,6 +69236,68 @@
       "judge": "Employment Judge Anderson",
       "tribunal_office": "Manchester",
       "key_principle": "Previous judgment set aside under Rule 21(5) of Employment Tribunal Procedure Rules 2024.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6023539/2025",
+      "case_name": "Mr R Sansom v Cumberland Council: 6023539/2025",
+      "claimant": "Mr R Sansom",
+      "respondent": "Cumberland Council",
+      "decision_date": "2026-03-30",
+      "publication_date": "2026-06-16",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a300130d95ffddb05d4b070/Mr_R_Sansom_v_Cumberland_Council__6023539_2025.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-r-sansom-v-cumberland-council-6023539-slash-2025",
+      "scraped_at": "2026-12-18T23:01:02.896382+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:01:06.100941+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge M Butler",
+      "tribunal_office": "Manchester Employment Tribunal",
+      "key_principle": "Claims dismissed for non-attendance where claimant's presence necessary to understand case particulars.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "2400046/2024",
+      "case_name": "Mrs M Griffin v Lancashire Logistics International Ltd: 2400046/2024",
+      "claimant": "Mrs M Griffin",
+      "respondent": "Lancashire Logistics International Ltd",
+      "decision_date": "2026-03-30",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a104d2c0a1a96d9418d27f0/Mrs_M_Griffin_v_Lancashire_Logistics_International_Limited_2400046_2024.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mrs-m-griffin-v-lancashire-logistics-international-ltd-2400046-slash-2024",
+      "scraped_at": "2026-12-18T23:07:25.456559+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:07:28.592474+00:00",
+      "outcome": "Claimant Won",
+      "total_award": 30729.0,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": 19619.0,
+        "other": 11110.0
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Benson",
+      "tribunal_office": "Liverpool",
+      "key_principle": "Claimant unfairly dismissed; basic award of £11,110 and compensatory award of £19,619 awarded.",
       "pdf_attempts": 1
     },
     {
@@ -68727,6 +71231,42 @@
       "key_principle": "Unfair dismissal claim struck out for having no reasonable prospect of success."
     },
     {
+      "case_ref": "6005607/2025",
+      "case_name": "Mr J Dimmock v Weinberger Ltd: 6005607/2025",
+      "claimant": "Mr J Dimmock",
+      "respondent": "Weinberger Ltd",
+      "decision_date": "2026-03-23",
+      "publication_date": "2026-06-11",
+      "jurisdiction_codes": [
+        "Age Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a294e92db0592d809052bf9/Mr_J_Dimmock_V_Weinberger_Limited_-6005607-2025-Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-j-dimmock-v-weinberger-ltd-6005607-slash-2025",
+      "scraped_at": "2026-12-18T23:01:50.732351+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:01:54.148014+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Age"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Harassment"
+      ],
+      "judge": "Employment Judge Shepherd",
+      "tribunal_office": "Leeds",
+      "key_principle": "Claims struck out as having no reasonable prospect of success.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "2306983/2020",
       "case_name": "A Downard v Grove Park Academies: 2306983/2020",
       "claimant": "A Downard",
@@ -70456,6 +72996,37 @@
       "sector": "Healthcare"
     },
     {
+      "case_ref": "6006739/2024",
+      "case_name": "R Nayyar v Sky Subscriber Services Ltd: 6006739/2024",
+      "claimant": "R Nayyar",
+      "respondent": "Sky Subscriber Services Ltd",
+      "decision_date": "2026-03-18",
+      "publication_date": "2026-06-10",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2802496d178a6fb7e31f5d/Richi_Nayyar_v_Sky_Subscriber_Services_Ltd_6006739-2024.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/r-nayyar-v-sky-subscriber-services-ltd-6006739-slash-2024",
+      "scraped_at": "2026-12-18T23:02:12.494127+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:02:15.936994+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Regional Employment Judge Khalil",
+      "tribunal_office": null,
+      "key_principle": "Claim struck out for non-compliance with tribunal orders and failure to actively pursue the claim.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "2303793/2023",
       "case_name": "Mr R Ritchie v Medway Maritime NHS Foundation Trust: 2303793/2023",
       "claimant": "Mr R Ritchie",
@@ -70806,6 +73377,42 @@
       "tribunal_office": "Birmingham",
       "key_principle": "Preliminary hearing applications to strike out claims or responses refused; procedural matter only.",
       "sector": "Transport"
+    },
+    {
+      "case_ref": "6018861/2025",
+      "case_name": "Mr O Prime v Mr Overalls Ltd: 6018861/2025",
+      "claimant": "Mr O Prime",
+      "respondent": "Mr Overalls Ltd",
+      "decision_date": "2026-03-17",
+      "publication_date": "2026-05-29",
+      "jurisdiction_codes": [
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a181424c7335e2ca6daac55/Mr_Oliver_Prime_v_Mr_Overalls_Ltd-6018861-2025-Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-o-prime-v-mr-overalls-ltd-6018861-slash-2025",
+      "scraped_at": "2026-12-18T23:03:37.644251+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:03:41.219098+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Sex"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Harassment"
+      ],
+      "judge": "Employment Judge Freshwater",
+      "tribunal_office": "Norwich Employment Tribunal",
+      "key_principle": "Claimant's claims of sex discrimination and harassment were not substantiated.",
+      "pdf_attempts": 1
     },
     {
       "case_ref": "3301664/2025",
@@ -72120,6 +74727,43 @@
       "tribunal_office": "Manchester",
       "key_principle": "Dismissal fair for misconduct despite disability-related procedural failures outside jurisdiction.",
       "sector": "Healthcare"
+    },
+    {
+      "case_ref": "3305604/2023",
+      "case_name": "M Gambrill v Whitworths Ltd: 3305604/2023",
+      "claimant": "M Gambrill",
+      "respondent": "Whitworths Ltd",
+      "decision_date": "2026-03-13",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a02f7992a6137e93226ba18/Martin_Gambrill_v_Whitworths_Limited_3305604_2023_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/m-gambrill-v-whitworths-ltd-3305604-slash-2023",
+      "scraped_at": "2026-12-18T23:06:09.972820+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:06:13.614080+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Indirect Discrimination",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Employment Judge Freshwater",
+      "tribunal_office": "Cambridge Employment Tribunal",
+      "key_principle": "Disability discrimination claims dismissed where claimant failed to establish unlawful treatment.",
+      "pdf_attempts": 1
     },
     {
       "case_ref": "6016376/2024",
@@ -73601,6 +76245,40 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "3303562/2024",
+      "case_name": "AS v PN: 3303562/2024",
+      "claimant": "AS",
+      "respondent": "PN",
+      "decision_date": "2026-03-09",
+      "publication_date": "2026-06-19",
+      "jurisdiction_codes": [
+        "Age Discrimination",
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2a9026d95ffddb05d4ae9b/AS_v_PN_3303562.2024_FMH_Consent_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/as-v-pn-3303562-slash-2024",
+      "scraped_at": "2026-12-18T22:59:45.695465+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T22:59:52.922955+00:00",
+      "outcome": "Claimant Won",
+      "total_award": 35000.0,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [],
+      "judge": "Employment Judge Hawksworth",
+      "tribunal_office": "Reading",
+      "key_principle": "Dismissal breached contract and constituted discrimination arising from disability under section 15 Equality Act 2010.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "6013012/2024",
       "case_name": "AMS v Scot Group Ltd: 6013012/2024",
       "claimant": "AMS",
@@ -74261,6 +76939,41 @@
       "judge": "EJ Webster",
       "tribunal_office": "London Central Employment Tribunal",
       "key_principle": "Claimant failed to establish facts from which discrimination on race or religion could be inferred.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6009712/2025",
+      "case_name": "Mr A Adam v Menzies Aviation (UK) Ltd: 6009712/2025",
+      "claimant": "Mr A Adam",
+      "respondent": "Menzies Aviation (UK) Ltd",
+      "decision_date": "2026-03-06",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Race Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a0edd04e0994f7c13d7b460/Mr_A_Adam_v_Menzies_Aviation_UK__Limited-6009712-2025-Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-a-adam-v-menzies-aviation-uk-ltd-6009712-slash-2025",
+      "scraped_at": "2026-12-18T23:06:36.273395+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:06:40.015394+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Race"
+      ],
+      "claim_types": [
+        "Direct Discrimination"
+      ],
+      "judge": "Employment Judge Gumbiti-Zimuto",
+      "tribunal_office": "Reading",
+      "key_principle": "Claims struck out; outcome on merits not determined by tribunal judgment.",
       "pdf_attempts": 1
     },
     {
@@ -75873,6 +78586,74 @@
       "tribunal_office": "Bristol",
       "key_principle": "Unfair dismissal found; disability discrimination claims dismissed despite procedural failures.",
       "sector": "Legal or Professional"
+    },
+    {
+      "case_ref": "6008505/2025",
+      "case_name": "Ms M Gilmartin v Mellors Catering Services Ltd: 6008505/2025",
+      "claimant": "Ms M Gilmartin",
+      "respondent": "Mellors Catering Services Ltd",
+      "decision_date": "2026-02-27",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a104b5a29bb11891b1cf07f/Ms_M_Gilmartin_v_Mellors_Catering_Services_Limited_-_6008505_2025_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/ms-m-gilmartin-v-mellors-catering-services-ltd-6008505-slash-2025",
+      "scraped_at": "2026-12-18T23:07:21.298760+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:07:23.767519+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [],
+      "judge": "Employment Judge Tobin",
+      "tribunal_office": "Manchester Employment Tribunal",
+      "key_principle": "Claims presented outside statutory time limits lack jurisdiction when extension not just and equitable.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "6000090/2025",
+      "case_name": "M Jarratt v The Home Office, Border Force: 6021775/2024 and 6000090/2025",
+      "claimant": "M Jarratt",
+      "respondent": "The Home Office, Border Force: 6021775/2024 and",
+      "decision_date": "2026-02-27",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a104e285e28c5cac81cf081/M_Jarratt_v_The_Home_Office__Border_Force_-_6021775_2024___6000090_2025_-_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/m-jarratt-v-the-home-office-border-force-6021775-slash-2024-and-6000090-slash-2025",
+      "scraped_at": "2026-12-18T23:07:29.998373+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:07:32.595959+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Employment Judge Batten",
+      "tribunal_office": "Manchester",
+      "key_principle": "Claimant was not a disabled person under the Equality Act 2010 at the material time.",
+      "pdf_attempts": 1
     },
     {
       "case_ref": "3315182/2020",
@@ -80219,6 +83000,42 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "2305065/2024",
+      "case_name": "Mr M Madden v Commissioner of Police of the Metropolis: 2305065/2024",
+      "claimant": "Mr M Madden",
+      "respondent": "Commissioner of Police of the Metropolis",
+      "decision_date": "2026-02-13",
+      "publication_date": "2026-06-10",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a2800293b15d05a7ce31f59/Mr_M_Madden_v_Commissioner_of_Police_of_the_Metropolis_2305065-2024_Reserved_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-m-madden-v-commissioner-of-police-of-the-metropolis-2305065-slash-2024",
+      "scraped_at": "2026-12-18T23:02:05.484583+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:02:11.093942+00:00",
+      "outcome": "Claimant Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Liz Ord",
+      "tribunal_office": "Croydon",
+      "key_principle": "Dismissal unfair where disability-related conduct not properly considered proportionately in context.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "6003603/2025",
       "case_name": "D Richardson v Brookdale Transport Ltd: 6003603/2025",
       "claimant": "D Richardson",
@@ -82350,6 +85167,37 @@
       "pdf_attempts": 1
     },
     {
+      "case_ref": "3313792/2022",
+      "case_name": "Ms B Harris v London Borough of Hounslow: 3313792/2022",
+      "claimant": "Ms B Harris",
+      "respondent": "London Borough of Hounslow",
+      "decision_date": "2026-02-06",
+      "publication_date": "2026-06-09",
+      "jurisdiction_codes": [
+        "Race Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6509a6434cd3c3000d68ccdb/Ms_B_Harris_v_London_Borough_of_Hounslow_-_3313792-2022-__Preliminary_Hearing_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/ms-b-harris-v-london-borough-of-hounslow-3313792-slash-2022",
+      "scraped_at": "2026-12-18T23:02:49.356218+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:02:52.810410+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge Boyes",
+      "tribunal_office": "Reading",
+      "key_principle": "Respondent's application for extension of time to present response was allowed.",
+      "pdf_attempts": 1
+    },
+    {
       "case_ref": "2406697/2024",
       "case_name": "Miss A O’Connor v John Lewis plc: 2406697/2024",
       "claimant": "Miss A O’Connor",
@@ -82793,6 +85641,116 @@
       "tribunal_office": "Hull",
       "key_principle": "Time limits for discrimination claims may be extended where just and equitable.",
       "sector": "Private Sector"
+    },
+    {
+      "case_ref": "3303025/2023",
+      "case_name": "Miss A Parsons v Royal Mail Group Ltd: 3314757/2022 and 3303025/2023",
+      "claimant": "Miss A Parsons",
+      "respondent": "Royal Mail Group Ltd: 3314757/2022 and",
+      "decision_date": "2026-02-05",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a0319a6cd2e0e8b5b20b46f/Miss_A_Parsons_v_Royal_Mail_Group_Ltd-3314757-2022_and_3303025-2023-Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/miss-a-parsons-v-royal-mail-group-ltd-3314757-slash-2022-and-3303025-slash-2023",
+      "scraped_at": "2026-12-18T23:05:48.821448+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:05:52.836722+00:00",
+      "outcome": "Claimant Won",
+      "total_award": 22035.1,
+      "award_breakdown": {
+        "injury_to_feelings": 9000.0,
+        "loss_of_earnings": 10263.0,
+        "other": 3772.1
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Employment Judge Partington",
+      "tribunal_office": "Watford Employment Tribunal",
+      "key_principle": "Disability discrimination succeeds where employer removes fixed duty route without reasonable adjustment.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "3311926/2024",
+      "case_name": "Mr C Williams v Clarion Housing Association Ltd: 3311926/2024",
+      "claimant": "Mr C Williams",
+      "respondent": "Clarion Housing Association Ltd",
+      "decision_date": "2026-02-05",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Disability Discrimination",
+        "Sex Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a0306f7e71c4cdf4026ba56/Mr_C_Williams_v_Clarion_Housing_Association_Limited-3311926-2024-Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-c-williams-v-clarion-housing-association-ltd-3311926-slash-2024",
+      "scraped_at": "2026-12-18T23:05:54.237950+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:05:56.869973+00:00",
+      "outcome": "Withdrawn",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Sex",
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Victimisation"
+      ],
+      "judge": "Mr. A Spencer",
+      "tribunal_office": "Norwich",
+      "key_principle": "Claims withdrawn or dismissed as out of time; no substantive findings made.",
+      "pdf_attempts": 1
+    },
+    {
+      "case_ref": "3302864/2022",
+      "case_name": "Mr S Murrell v Norse Commercial Services Ltd: 3320853/2021 and 3302864/2022",
+      "claimant": "Mr S Murrell",
+      "respondent": "Norse Commercial Services Ltd: 3320853/2021 and",
+      "decision_date": "2026-02-05",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/65080de46771b90014fdabaf/Mr_S_Murrell_v_Norse_Commercial_Services_Limited_3320853.2021___others_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/mr-s-murrell-v-norse-commercial-services-ltd-3320853-slash-2021-and-3302864-slash-2022",
+      "scraped_at": "2026-12-18T23:05:58.306400+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:06:04.423316+00:00",
+      "outcome": "Unknown",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Disability"
+      ],
+      "claim_types": [
+        "Direct Discrimination",
+        "Failure to Make Reasonable Adjustments"
+      ],
+      "judge": "Employment Judge Postle",
+      "tribunal_office": "Norwich",
+      "key_principle": "Procedural strike-out application requires consideration of persistent breach of tribunal orders and fair trial possibility.",
+      "pdf_attempts": 1
     },
     {
       "case_ref": "6013180/2025",
@@ -113275,6 +116233,41 @@
       "tribunal_office": "Bristol ET",
       "key_principle": null,
       "sector": "Private Sector"
+    },
+    {
+      "case_ref": "6004854/2025",
+      "case_name": "L Huna v DPD Group UK Ltd: 6004854/2025",
+      "claimant": "L Huna",
+      "respondent": "DPD Group UK Ltd",
+      "decision_date": "2025-10-24",
+      "publication_date": "2026-06-19",
+      "jurisdiction_codes": [
+        "Race Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a3291496422bec01b1176b9/Ledian_Huna_v_DPD_Group_UK_Limited_-_6004854_2025_-_Judgment_.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/l-huna-v-dpd-group-uk-ltd-6004854-slash-2025",
+      "scraped_at": "2026-12-18T22:58:54.007151+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T22:58:58.978565+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [
+        "Race"
+      ],
+      "claim_types": [
+        "Direct Discrimination"
+      ],
+      "judge": "A.M.S. Green",
+      "tribunal_office": "London East Hearing Centre",
+      "key_principle": "Claims struck out as having no reasonable prospect of success or inability to hold fair hearing.",
+      "pdf_attempts": 1
     },
     {
       "case_ref": "3306562/2021",
@@ -180955,7 +183948,7 @@
       "page_url": "https://www.gov.uk/employment-tribunal-decisions/mrs-h-c-shea-v-dl-insurance-services-ltd-4105158-slash-2024",
       "scraped_at": "2026-05-23T01:22:35.452750+00:00",
       "pdf_parsed": false,
-      "pdf_parsed_at": "2026-05-23T01:22:35.452863+00:00",
+      "pdf_parsed_at": "2026-12-18T23:07:32.596100+00:00",
       "outcome": "Unknown",
       "total_award": null,
       "award_breakdown": {
@@ -180968,7 +183961,8 @@
       "judge": null,
       "tribunal_office": null,
       "key_principle": null,
-      "sector": null
+      "sector": null,
+      "pdf_attempts": 1
     },
     {
       "case_ref": "6001838/2024",
@@ -252637,6 +255631,37 @@
       "tribunal_office": "Employment Tribunals (Scotland)",
       "key_principle": "Disability discrimination claim presented outside statutory time limit accepted as just and equitable.",
       "sector": "Private Sector"
+    },
+    {
+      "case_ref": "3311114/2023",
+      "case_name": "AB v Indivior UK Ltd: 3311114/2023",
+      "claimant": "AB",
+      "respondent": "Indivior UK Ltd",
+      "decision_date": "2024-08-30",
+      "publication_date": "2026-05-26",
+      "jurisdiction_codes": [
+        "Disability Discrimination"
+      ],
+      "country": "England and Wales",
+      "tribunal_level": "Employment Tribunal",
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a15ac2e9819be865f421d45/AB_v_Indivior_UK_Ltd_3311114.2023_amended_Anonymised_Judgment.pdf",
+      "page_url": "https://www.gov.uk/employment-tribunal-decisions/ab-v-indivior-uk-ltd-3311114-slash-2023",
+      "scraped_at": "2026-12-18T23:05:42.512179+00:00",
+      "pdf_parsed": true,
+      "pdf_parsed_at": "2026-12-18T23:05:46.678982+00:00",
+      "outcome": "Respondent Won",
+      "total_award": null,
+      "award_breakdown": {
+        "injury_to_feelings": null,
+        "loss_of_earnings": null,
+        "other": null
+      },
+      "protected_characteristics": [],
+      "claim_types": [],
+      "judge": "Employment Judge S. Matthews",
+      "tribunal_office": "Watford",
+      "key_principle": "A person without grant of probate or letters of administration lacks standing to bring discrimination claims on behalf of a deceased's estate.",
+      "pdf_attempts": 1
     },
     {
       "case_ref": "1303389/2024",
