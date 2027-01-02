@@ -3,7 +3,7 @@
     "description": "Employment Tribunal decisions tagged with Equality Act 2010 jurisdiction codes, with PDF-parsed outcome and award data where available.",
     "source": "GOV.UK Employment Tribunal Decisions service",
     "source_url": "https://www.gov.uk/employment-tribunal-decisions",
-    "last_updated": "2027-01-01T14:47:43.248226+00:00",
+    "last_updated": "2027-01-02T13:18:39.057150+00:00",
     "total_cases": 9752,
     "pdf_parsed_cases": 9751,
     "pdf_parsing_model": "claude-haiku-4-5-20251001"
